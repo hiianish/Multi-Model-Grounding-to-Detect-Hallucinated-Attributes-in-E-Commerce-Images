@@ -27,3 +27,5 @@ plots/
 # OS files
 .DS_Store
 Thumbs.db
+
+*.pt
