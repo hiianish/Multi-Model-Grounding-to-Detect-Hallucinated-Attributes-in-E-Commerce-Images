@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Data folders (IMPORTANT)
+data/
+images/
+plots/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large files
+*.zip
+*.tar
+*.gz
+
+# PDFs
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
