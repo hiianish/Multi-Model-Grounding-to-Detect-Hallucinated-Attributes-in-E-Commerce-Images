@@ -1,0 +1,2802 @@
+{
+  "B072ZLCB3M": {
+    "item_id": "B072ZLCB3M",
+    "category": "TABLE",
+    "image_path": "images\\B072ZLCB3M.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "Org\u00e1nico moderno."
+  },
+  "B075NR8HWJ": {
+    "item_id": "B075NR8HWJ",
+    "category": "CHAIR",
+    "image_path": "images\\B075NR8HWJ.jpg",
+    "gt_color": "Grau",
+    "gt_style": "Chair"
+  },
+  "B07QQX57CD": {
+    "item_id": "B07QQX57CD",
+    "category": "TABLE",
+    "image_path": "images\\B07QQX57CD.jpg",
+    "gt_color": "Navy",
+    "gt_style": "AmazonBasics Business Laptop Case - 38 cm, Navy"
+  },
+  "B07DBFT2YG": {
+    "item_id": "B07DBFT2YG",
+    "category": "TABLE",
+    "image_path": "images\\B07DBFT2YG.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\u5496\u5561\u684c"
+  },
+  "B073P3NK7T": {
+    "item_id": "B073P3NK7T",
+    "category": "LAMP",
+    "image_path": "images\\B073P3NK7T.jpg",
+    "gt_color": "\ud558\uc580\uc0c9",
+    "gt_style": "\u957f\u65b9\u5f62"
+  },
+  "B07KR9WBN7": {
+    "item_id": "B07KR9WBN7",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR9WBN7.jpg",
+    "gt_color": "Cream",
+    "gt_style": "Woven Fabric"
+  },
+  "B07QMQMQQ8": {
+    "item_id": "B07QMQMQQ8",
+    "category": "TABLE",
+    "image_path": "images\\B07QMQMQQ8.jpg",
+    "gt_color": "Noir",
+    "gt_style": "AmazonBasics Sacoche professionnelle pour ordinateur portable - 43\u00a0cm, Noir"
+  },
+  "B07VSV4783": {
+    "item_id": "B07VSV4783",
+    "category": "SOFA",
+    "image_path": "images\\B07VSV4783.jpg",
+    "gt_color": "Verde Scuro",
+    "gt_style": "Divano a 3 posti"
+  },
+  "B07DBHCKHY": {
+    "item_id": "B07DBHCKHY",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBHCKHY.jpg",
+    "gt_color": "\ub808\ub4dc",
+    "gt_style": "Glam"
+  },
+  "B07NR2M291": {
+    "item_id": "B07NR2M291",
+    "category": "CHAIR",
+    "image_path": "images\\B07NR2M291.jpg",
+    "gt_color": "Gris / Noir",
+    "gt_style": "Tissu"
+  },
+  "B07HKDSM1J": {
+    "item_id": "B07HKDSM1J",
+    "category": "LAMP",
+    "image_path": "images\\B07HKDSM1J.jpg",
+    "gt_color": "Tan/Pink",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07SMJY29H": {
+    "item_id": "B07SMJY29H",
+    "category": "TABLE",
+    "image_path": "images\\B07SMJY29H.jpg",
+    "gt_color": "Quercia Selvatica",
+    "gt_style": "Moderno"
+  },
+  "B07SHYWXZ8": {
+    "item_id": "B07SHYWXZ8",
+    "category": "SOFA",
+    "image_path": "images\\B07SHYWXZ8.jpg",
+    "gt_color": "Turkos",
+    "gt_style": "Stol (70 x 93)"
+  },
+  "B082X3MMFS": {
+    "item_id": "B082X3MMFS",
+    "category": "CHAIR",
+    "image_path": "images\\B082X3MMFS.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Ejecutivo"
+  },
+  "B07HPQ7HB5": {
+    "item_id": "B07HPQ7HB5",
+    "category": "SOFA",
+    "image_path": "images\\B07HPQ7HB5.jpg",
+    "gt_color": "Ecru",
+    "gt_style": "Modern"
+  },
+  "B07KR89SZ1": {
+    "item_id": "B07KR89SZ1",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR89SZ1.jpg",
+    "gt_color": "Arrow",
+    "gt_style": "Arrow"
+  },
+  "B07K4YXTZH": {
+    "item_id": "B07K4YXTZH",
+    "category": "LAMP",
+    "image_path": "images\\B07K4YXTZH.jpg",
+    "gt_color": "Nickel",
+    "gt_style": "Moderno"
+  },
+  "B071PDYKYB": {
+    "item_id": "B071PDYKYB",
+    "category": "CHAIR",
+    "image_path": "images\\B071PDYKYB.jpg",
+    "gt_color": "\u8d1d\u58f3\u8272",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07CB54MM3": {
+    "item_id": "B07CB54MM3",
+    "category": "SOFA",
+    "image_path": "images\\B07CB54MM3.jpg",
+    "gt_color": "\u6696\u7070\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07RHBHNC7": {
+    "item_id": "B07RHBHNC7",
+    "category": "TABLE",
+    "image_path": "images\\B07RHBHNC7.jpg",
+    "gt_color": "\u0d24\u0d35\u0d3f\u0d1f\u0d4d\u0d1f\u0d4d",
+    "gt_style": "\u0d38\u0d2e\u0d15\u0d3e\u0d32\u0d3f\u0d15\u0d02"
+  },
+  "B07TJVTZRF": {
+    "item_id": "B07TJVTZRF",
+    "category": "CHAIR",
+    "image_path": "images\\B07TJVTZRF.jpg",
+    "gt_color": "Bianco",
+    "gt_style": "Sedia da scrivania"
+  },
+  "B082Q9C9YJ": {
+    "item_id": "B082Q9C9YJ",
+    "category": "SOFA",
+    "image_path": "images\\B082Q9C9YJ.jpg",
+    "gt_color": "Ash Gray",
+    "gt_style": "Sofa"
+  },
+  "B07KYR2DKC": {
+    "item_id": "B07KYR2DKC",
+    "category": "TABLE",
+    "image_path": "images\\B07KYR2DKC.jpg",
+    "gt_color": "SILVER",
+    "gt_style": "Enda"
+  },
+  "B07QXJQNSM": {
+    "item_id": "B07QXJQNSM",
+    "category": "TABLE",
+    "image_path": "images\\B07QXJQNSM.jpg",
+    "gt_color": "kastanjebruin",
+    "gt_style": "AmazonBasics \u2013 business tas voor laptop, 43,18 cm, kastanjebruin"
+  },
+  "B07SJ75Y1M": {
+    "item_id": "B07SJ75Y1M",
+    "category": "TABLE",
+    "image_path": "images\\B07SJ75Y1M.jpg",
+    "gt_color": "Wild Oak",
+    "gt_style": "Modern"
+  },
+  "B075NP5K3L": {
+    "item_id": "B075NP5K3L",
+    "category": "SOFA",
+    "image_path": "images\\B075NP5K3L.jpg",
+    "gt_color": "lichtgrijs",
+    "gt_style": "3-zitsbank."
+  },
+  "B07HYY8ZGY": {
+    "item_id": "B07HYY8ZGY",
+    "category": "SOFA",
+    "image_path": "images\\B07HYY8ZGY.jpg",
+    "gt_color": "Niebla (Haze)",
+    "gt_style": "Transicional"
+  },
+  "B084T9X9NN": {
+    "item_id": "B084T9X9NN",
+    "category": "TABLE",
+    "image_path": "images\\B084T9X9NN.jpg",
+    "gt_color": "Antique Gray",
+    "gt_style": "Coffee Table"
+  },
+  "B07K35ZXB6": {
+    "item_id": "B07K35ZXB6",
+    "category": "CHAIR",
+    "image_path": "images\\B07K35ZXB6.jpg",
+    "gt_color": "Yellow",
+    "gt_style": "Linen"
+  },
+  "B07QTD9VPM": {
+    "item_id": "B07QTD9VPM",
+    "category": "CHAIR",
+    "image_path": "images\\B07QTD9VPM.jpg",
+    "gt_color": "Light Grey",
+    "gt_style": "Set of 2 Bar Stools"
+  },
+  "B07BWK7JWZ": {
+    "item_id": "B07BWK7JWZ",
+    "category": "SOFA",
+    "image_path": "images\\B07BWK7JWZ.jpg",
+    "gt_color": "\u68d5\u8272\uff08Saddle\uff09",
+    "gt_style": "\uc0b0\uc5c5"
+  },
+  "B07TJSVJ4B": {
+    "item_id": "B07TJSVJ4B",
+    "category": "CHAIR",
+    "image_path": "images\\B07TJSVJ4B.jpg",
+    "gt_color": "Noir",
+    "gt_style": "Executive"
+  },
+  "B07K51RSPW": {
+    "item_id": "B07K51RSPW",
+    "category": "LAMP",
+    "image_path": "images\\B07K51RSPW.jpg",
+    "gt_color": "Nickel",
+    "gt_style": "Moderno"
+  },
+  "B07KR9GKL1": {
+    "item_id": "B07KR9GKL1",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR9GKL1.jpg",
+    "gt_color": "Ivory",
+    "gt_style": "Ivory Cotton"
+  },
+  "B07DBCG1Q2": {
+    "item_id": "B07DBCG1Q2",
+    "category": "LAMP",
+    "image_path": "images\\B07DBCG1Q2.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07B4Z9PWF": {
+    "item_id": "B07B4Z9PWF",
+    "category": "LAMP",
+    "image_path": "images\\B07B4Z9PWF.jpg",
+    "gt_color": "Paint+plating",
+    "gt_style": "Pillar"
+  },
+  "B07WL2VHTG": {
+    "item_id": "B07WL2VHTG",
+    "category": "TABLE",
+    "image_path": "images\\B07WL2VHTG.jpg",
+    "gt_color": "Brown",
+    "gt_style": "table d'appoint"
+  },
+  "B07H8PS46Q": {
+    "item_id": "B07H8PS46Q",
+    "category": "TABLE",
+    "image_path": "images\\B07H8PS46Q.jpg",
+    "gt_color": "Canyon-ek",
+    "gt_style": "Utdragbart matbord 160\u2013200 cm"
+  },
+  "B07MF1SRH5": {
+    "item_id": "B07MF1SRH5",
+    "category": "TABLE",
+    "image_path": "images\\B07MF1SRH5.jpg",
+    "gt_color": "\uc624\ud504 \ud654\uc774\ud2b8",
+    "gt_style": "Dise\u00f1o de Damasco"
+  },
+  "B07MBFDHRY": {
+    "item_id": "B07MBFDHRY",
+    "category": "TABLE",
+    "image_path": "images\\B07MBFDHRY.jpg",
+    "gt_color": "\u7070\u8272",
+    "gt_style": "\u4e09\u53f6\u8349\u56fe\u6848"
+  },
+  "B07SJ7S29M": {
+    "item_id": "B07SJ7S29M",
+    "category": "CHAIR",
+    "image_path": "images\\B07SJ7S29M.jpg",
+    "gt_color": "C\u0153ur de H\u00eatre",
+    "gt_style": "Moderne"
+  },
+  "B07P5LN16X": {
+    "item_id": "B07P5LN16X",
+    "category": "SOFA",
+    "image_path": "images\\B07P5LN16X.jpg",
+    "gt_color": "\u5496\u5561\u8272\uff08Caramel\uff09",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B0888M8SYP": {
+    "item_id": "B0888M8SYP",
+    "category": "CHAIR",
+    "image_path": "images\\B0888M8SYP.jpg",
+    "gt_color": "Rojo",
+    "gt_style": "classical"
+  },
+  "B07DBDV3FH": {
+    "item_id": "B07DBDV3FH",
+    "category": "LAMP",
+    "image_path": "images\\B07DBDV3FH.jpg",
+    "gt_color": "\u62c9\u4e1d\u94a2",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07WJ58GDB": {
+    "item_id": "B07WJ58GDB",
+    "category": "SOFA",
+    "image_path": "images\\B07WJ58GDB.jpg",
+    "gt_color": "BROWN",
+    "gt_style": "Contemporary"
+  },
+  "B00I8T4J5C": {
+    "item_id": "B00I8T4J5C",
+    "category": "TABLE",
+    "image_path": "images\\B00I8T4J5C.jpg",
+    "gt_color": "Black",
+    "gt_style": "1-Pack"
+  },
+  "B075X33RZL": {
+    "item_id": "B075X33RZL",
+    "category": "CHAIR",
+    "image_path": "images\\B075X33RZL.jpg",
+    "gt_color": "\u84dd\u8272",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07VC3QP7G": {
+    "item_id": "B07VC3QP7G",
+    "category": "CHAIR",
+    "image_path": "images\\B07VC3QP7G.jpg",
+    "gt_color": "BRON",
+    "gt_style": "Uitvoerend"
+  },
+  "B082VMDZKZ": {
+    "item_id": "B082VMDZKZ",
+    "category": "SOFA",
+    "image_path": "images\\B082VMDZKZ.jpg",
+    "gt_color": "\u76ae\u9769\u7070",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07KR86C57": {
+    "item_id": "B07KR86C57",
+    "category": "SOFA",
+    "image_path": "images\\B07KR86C57.jpg",
+    "gt_color": "Lace",
+    "gt_style": "Baldwin"
+  },
+  "B07P5LMN2C": {
+    "item_id": "B07P5LMN2C",
+    "category": "SOFA",
+    "image_path": "images\\B07P5LMN2C.jpg",
+    "gt_color": "\uc610\ub85c\uc6b0",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B089QZJRP4": {
+    "item_id": "B089QZJRP4",
+    "category": "LAMP",
+    "image_path": "images\\B089QZJRP4.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Moderno"
+  },
+  "B07M6PKCM3": {
+    "item_id": "B07M6PKCM3",
+    "category": "TABLE",
+    "image_path": "images\\B07M6PKCM3.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "Dise\u00f1o de Damasco"
+  },
+  "B07KRBDWCQ": {
+    "item_id": "B07KRBDWCQ",
+    "category": "SOFA",
+    "image_path": "images\\B07KRBDWCQ.jpg",
+    "gt_color": "Gunmetal",
+    "gt_style": "Raconteur"
+  },
+  "B07DBHCKKS": {
+    "item_id": "B07DBHCKKS",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHCKKS.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "\u53f0\u706f"
+  },
+  "B086GM9TTD": {
+    "item_id": "B086GM9TTD",
+    "category": "CHAIR",
+    "image_path": "images\\B086GM9TTD.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Negro"
+  },
+  "B07DB8XGY2": {
+    "item_id": "B07DB8XGY2",
+    "category": "SOFA",
+    "image_path": "images\\B07DB8XGY2.jpg",
+    "gt_color": "\u0628\u0644\u0648 \u0627\u0632\u0648\u0631",
+    "gt_style": "\u062a\u0631\u0627\u0646\u0632\u064a\u0634\u064a\u0646\u0627\u0644"
+  },
+  "B07DBDX5VT": {
+    "item_id": "B07DBDX5VT",
+    "category": "TABLE",
+    "image_path": "images\\B07DBDX5VT.jpg",
+    "gt_color": "Blanco r\u00fastico",
+    "gt_style": "\u5496\u5561\u684c"
+  },
+  "B07K7LZVPT": {
+    "item_id": "B07K7LZVPT",
+    "category": "CHAIR",
+    "image_path": "images\\B07K7LZVPT.jpg",
+    "gt_color": "Natuurlijk",
+    "gt_style": "Y"
+  },
+  "B0825CP3NS": {
+    "item_id": "B0825CP3NS",
+    "category": "LAMP",
+    "image_path": "images\\B0825CP3NS.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Stick"
+  },
+  "B07K29PDYS": {
+    "item_id": "B07K29PDYS",
+    "category": "SOFA",
+    "image_path": "images\\B07K29PDYS.jpg",
+    "gt_color": "Forest",
+    "gt_style": "Velvet"
+  },
+  "B00EUL2B16": {
+    "item_id": "B00EUL2B16",
+    "category": "CHAIR",
+    "image_path": "images\\B00EUL2B16.jpg",
+    "gt_color": "Pierced Splat Back",
+    "gt_style": "Contemporary"
+  },
+  "B073P3562J": {
+    "item_id": "B073P3562J",
+    "category": "LAMP",
+    "image_path": "images\\B073P3562J.jpg",
+    "gt_color": "Gold",
+    "gt_style": "Table Lamp"
+  },
+  "B0824FH9GS": {
+    "item_id": "B0824FH9GS",
+    "category": "LAMP",
+    "image_path": "images\\B0824FH9GS.jpg",
+    "gt_color": "Dark Bronze",
+    "gt_style": "Table"
+  },
+  "B07B4NVYM9": {
+    "item_id": "B07B4NVYM9",
+    "category": "SOFA",
+    "image_path": "images\\B07B4NVYM9.jpg",
+    "gt_color": "Rouge Red",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07BWLJRCD": {
+    "item_id": "B07BWLJRCD",
+    "category": "SOFA",
+    "image_path": "images\\B07BWLJRCD.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07QL9RTFQ": {
+    "item_id": "B07QL9RTFQ",
+    "category": "CHAIR",
+    "image_path": "images\\B07QL9RTFQ.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Low-Back Task Chair"
+  },
+  "B07HZ7PG4D": {
+    "item_id": "B07HZ7PG4D",
+    "category": "CHAIR",
+    "image_path": "images\\B07HZ7PG4D.jpg",
+    "gt_color": "\u9e3d\u5b50",
+    "gt_style": "Sill\u00f3n de amor orientado a la izquierda"
+  },
+  "B07QTK9CXH": {
+    "item_id": "B07QTK9CXH",
+    "category": "TABLE",
+    "image_path": "images\\B07QTK9CXH.jpg",
+    "gt_color": "Blanco Y Efecto Hormig\u00f3n",
+    "gt_style": "Mesa de centro"
+  },
+  "B07DBHCKJ5": {
+    "item_id": "B07DBHCKJ5",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBHCKJ5.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07BWM2CR9": {
+    "item_id": "B07BWM2CR9",
+    "category": "SOFA",
+    "image_path": "images\\B07BWM2CR9.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\uc0b0\uc5c5"
+  },
+  "B07HPJ9V3J": {
+    "item_id": "B07HPJ9V3J",
+    "category": "CHAIR",
+    "image_path": "images\\B07HPJ9V3J.jpg",
+    "gt_color": "Turquoise",
+    "gt_style": "Modern"
+  },
+  "B07KR85FMX": {
+    "item_id": "B07KR85FMX",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR85FMX.jpg",
+    "gt_color": "Light Grey",
+    "gt_style": "Elba"
+  },
+  "B0857P684G": {
+    "item_id": "B0857P684G",
+    "category": "LAMP",
+    "image_path": "images\\B0857P684G.jpg",
+    "gt_color": "Crystal Pink",
+    "gt_style": "Cylinder shape"
+  },
+  "B07HPQFNC9": {
+    "item_id": "B07HPQFNC9",
+    "category": "SOFA",
+    "image_path": "images\\B07HPQFNC9.jpg",
+    "gt_color": "Ecru",
+    "gt_style": "Modern"
+  },
+  "B07J1YW3YT": {
+    "item_id": "B07J1YW3YT",
+    "category": "TABLE",
+    "image_path": "images\\B07J1YW3YT.jpg",
+    "gt_color": "\u5929\u7136",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07TGC3432": {
+    "item_id": "B07TGC3432",
+    "category": "CHAIR",
+    "image_path": "images\\B07TGC3432.jpg",
+    "gt_color": "Hn\u011bd\u00e1",
+    "gt_style": "Set met 2 eetkamerstoelen."
+  },
+  "B01N3MBCKT": {
+    "item_id": "B01N3MBCKT",
+    "category": "TABLE",
+    "image_path": "images\\B01N3MBCKT.jpg",
+    "gt_color": "Grey",
+    "gt_style": "End Table"
+  },
+  "B07K7NV52J": {
+    "item_id": "B07K7NV52J",
+    "category": "CHAIR",
+    "image_path": "images\\B07K7NV52J.jpg",
+    "gt_color": "Faggio",
+    "gt_style": "Moderno"
+  },
+  "B07374SBFN": {
+    "item_id": "B07374SBFN",
+    "category": "LAMP",
+    "image_path": "images\\B07374SBFN.jpg",
+    "gt_color": "Lat\u00f3n cepillado",
+    "gt_style": "L\u00e1mpara de pie"
+  },
+  "B07KR9C1N8": {
+    "item_id": "B07KR9C1N8",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR9C1N8.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Glencrest"
+  },
+  "B07SFXGYPW": {
+    "item_id": "B07SFXGYPW",
+    "category": "SOFA",
+    "image_path": "images\\B07SFXGYPW.jpg",
+    "gt_color": "Lime",
+    "gt_style": "CHAISE LONGUE (93 x 145)"
+  },
+  "B07JHFV2NJ": {
+    "item_id": "B07JHFV2NJ",
+    "category": "TABLE",
+    "image_path": "images\\B07JHFV2NJ.jpg",
+    "gt_color": "negro",
+    "gt_style": "Funda para port\u00e1til"
+  },
+  "B07R4T5PN8": {
+    "item_id": "B07R4T5PN8",
+    "category": "SOFA",
+    "image_path": "images\\B07R4T5PN8.jpg",
+    "gt_color": "Gris Fonc\u00e9",
+    "gt_style": "Moderne"
+  },
+  "B01EFMIUW8": {
+    "item_id": "B01EFMIUW8",
+    "category": "TABLE",
+    "image_path": "images\\B01EFMIUW8.jpg",
+    "gt_color": "Purple",
+    "gt_style": "1-Pack"
+  },
+  "B085FHBF21": {
+    "item_id": "B085FHBF21",
+    "category": "CHAIR",
+    "image_path": "images\\B085FHBF21.jpg",
+    "gt_color": "gris",
+    "gt_style": "Moderno"
+  },
+  "B07JK8GLJB": {
+    "item_id": "B07JK8GLJB",
+    "category": "CHAIR",
+    "image_path": "images\\B07JK8GLJB.jpg",
+    "gt_color": "Gris Fonc\u00e9",
+    "gt_style": "Chaise de salle \u00e0 manger"
+  },
+  "B086JJQQZ3": {
+    "item_id": "B086JJQQZ3",
+    "category": "CHAIR",
+    "image_path": "images\\B086JJQQZ3.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Without Nailheads"
+  },
+  "B07B85FJDF": {
+    "item_id": "B07B85FJDF",
+    "category": "TABLE",
+    "image_path": "images\\B07B85FJDF.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "0"
+  },
+  "B07SH7KLP5": {
+    "item_id": "B07SH7KLP5",
+    "category": "TABLE",
+    "image_path": "images\\B07SH7KLP5.jpg",
+    "gt_color": "Natural",
+    "gt_style": "Moderno"
+  },
+  "B07JW72ZQ8": {
+    "item_id": "B07JW72ZQ8",
+    "category": "SOFA",
+    "image_path": "images\\B07JW72ZQ8.jpg",
+    "gt_color": "\u5496\u5561\u8272\uff08Caramel\uff09",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B085FJW92H": {
+    "item_id": "B085FJW92H",
+    "category": "CHAIR",
+    "image_path": "images\\B085FJW92H.jpg",
+    "gt_color": "Light Blue",
+    "gt_style": "Transitional"
+  },
+  "B07J2B91QQ": {
+    "item_id": "B07J2B91QQ",
+    "category": "TABLE",
+    "image_path": "images\\B07J2B91QQ.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07V6BWRF8": {
+    "item_id": "B07V6BWRF8",
+    "category": "CHAIR",
+    "image_path": "images\\B07V6BWRF8.jpg",
+    "gt_color": "Noir",
+    "gt_style": "Professionnel"
+  },
+  "B087ZFFSZB": {
+    "item_id": "B087ZFFSZB",
+    "category": "CHAIR",
+    "image_path": "images\\B087ZFFSZB.jpg",
+    "gt_color": "Black",
+    "gt_style": "Medium Chair"
+  },
+  "B0824FBQC9": {
+    "item_id": "B0824FBQC9",
+    "category": "LAMP",
+    "image_path": "images\\B0824FBQC9.jpg",
+    "gt_color": "Dark Bronze",
+    "gt_style": "Table"
+  },
+  "B07B4MHTM6": {
+    "item_id": "B07B4MHTM6",
+    "category": "SOFA",
+    "image_path": "images\\B07B4MHTM6.jpg",
+    "gt_color": "\uc2e4\ubc84",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07K7K9224": {
+    "item_id": "B07K7K9224",
+    "category": "TABLE",
+    "image_path": "images\\B07K7K9224.jpg",
+    "gt_color": "Roble Salvaje",
+    "gt_style": "Moderno"
+  },
+  "B07KRB8H9Z": {
+    "item_id": "B07KRB8H9Z",
+    "category": "CHAIR",
+    "image_path": "images\\B07KRB8H9Z.jpg",
+    "gt_color": "Light Grey",
+    "gt_style": "Linoso"
+  },
+  "B0829PFMS1": {
+    "item_id": "B0829PFMS1",
+    "category": "CHAIR",
+    "image_path": "images\\B0829PFMS1.jpg",
+    "gt_color": "Crema",
+    "gt_style": "Ejecutivo"
+  },
+  "B07KRB8CGW": {
+    "item_id": "B07KRB8CGW",
+    "category": "CHAIR",
+    "image_path": "images\\B07KRB8CGW.jpg",
+    "gt_color": "Brown",
+    "gt_style": "Bonita"
+  },
+  "B07HK3PNSK": {
+    "item_id": "B07HK3PNSK",
+    "category": "LAMP",
+    "image_path": "images\\B07HK3PNSK.jpg",
+    "gt_color": "White",
+    "gt_style": "Pineapple"
+  },
+  "B072M1WJC7": {
+    "item_id": "B072M1WJC7",
+    "category": "SOFA",
+    "image_path": "images\\B072M1WJC7.jpg",
+    "gt_color": "\u7070\u8272\u7f16\u7ec7",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07VMLF9L1": {
+    "item_id": "B07VMLF9L1",
+    "category": "CHAIR",
+    "image_path": "images\\B07VMLF9L1.jpg",
+    "gt_color": "Donkerblauw, gelakte beukenhouten poten",
+    "gt_style": "Ruststoel"
+  },
+  "B078J9V2PQ": {
+    "item_id": "B078J9V2PQ",
+    "category": "CHAIR",
+    "image_path": "images\\B078J9V2PQ.jpg",
+    "gt_color": "\u0d13\u0d31\u0d1e\u0d4d\u0d1a\u0d4d",
+    "gt_style": "\u0d38\u0d2e\u0d15\u0d3e\u0d32\u0d3f\u0d15\u0d02"
+  },
+  "B07J2JGT7Y": {
+    "item_id": "B07J2JGT7Y",
+    "category": "SOFA",
+    "image_path": "images\\B07J2JGT7Y.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\u4e61\u6751\u98ce"
+  },
+  "B07WN53W8K": {
+    "item_id": "B07WN53W8K",
+    "category": "SOFA",
+    "image_path": "images\\B07WN53W8K.jpg",
+    "gt_color": "BLUE",
+    "gt_style": "Contemporary"
+  },
+  "B082BLFMRC": {
+    "item_id": "B082BLFMRC",
+    "category": "CHAIR",
+    "image_path": "images\\B082BLFMRC.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07VB7QF86": {
+    "item_id": "B07VB7QF86",
+    "category": "TABLE",
+    "image_path": "images\\B07VB7QF86.jpg",
+    "gt_color": "Ecru",
+    "gt_style": "End Table"
+  },
+  "B072Y5MZQH": {
+    "item_id": "B072Y5MZQH",
+    "category": "CHAIR",
+    "image_path": "images\\B072Y5MZQH.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "\u5ba2\u5ea7\u6905"
+  },
+  "B07TNKZ6MV": {
+    "item_id": "B07TNKZ6MV",
+    "category": "TABLE",
+    "image_path": "images\\B07TNKZ6MV.jpg",
+    "gt_color": "White",
+    "gt_style": "Modern"
+  },
+  "B07DBGXFVF": {
+    "item_id": "B07DBGXFVF",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBGXFVF.jpg",
+    "gt_color": "\u05d7\u05d5\u05dd \u05d1\u05d4\u05d9\u05e8",
+    "gt_style": "\u6905\u5b50"
+  },
+  "B079967QG5": {
+    "item_id": "B079967QG5",
+    "category": "CHAIR",
+    "image_path": "images\\B079967QG5.jpg",
+    "gt_color": "Yellow",
+    "gt_style": "\u0915\u0902\u091f\u0947\u0902\u092a\u0930\u0947\u0930\u0940"
+  },
+  "B07JY29YYP": {
+    "item_id": "B07JY29YYP",
+    "category": "CHAIR",
+    "image_path": "images\\B07JY29YYP.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "Transitional"
+  },
+  "B084W339RK": {
+    "item_id": "B084W339RK",
+    "category": "CHAIR",
+    "image_path": "images\\B084W339RK.jpg",
+    "gt_color": "Pizarra",
+    "gt_style": "Con brazos"
+  },
+  "B07BWJCZJX": {
+    "item_id": "B07BWJCZJX",
+    "category": "CHAIR",
+    "image_path": "images\\B07BWJCZJX.jpg",
+    "gt_color": "\u05db\u05d7\u05d5\u05dc",
+    "gt_style": "\u062a\u0631\u0627\u0646\u0632\u064a\u0634\u064a\u0646\u0627\u0644"
+  },
+  "B07VPNXRF5": {
+    "item_id": "B07VPNXRF5",
+    "category": "SOFA",
+    "image_path": "images\\B07VPNXRF5.jpg",
+    "gt_color": "Vert Bouteille",
+    "gt_style": "Canap\u00e9 2,5\u00a0places"
+  },
+  "B07HZ72L2H": {
+    "item_id": "B07HZ72L2H",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ72L2H.jpg",
+    "gt_color": "Linen",
+    "gt_style": "Sof\u00e1 con orientaci\u00f3n derecha"
+  },
+  "B07GNNPB3M": {
+    "item_id": "B07GNNPB3M",
+    "category": "LAMP",
+    "image_path": "images\\B07GNNPB3M.jpg",
+    "gt_color": "\u7126\u6a59\u8272",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07W421VGL": {
+    "item_id": "B07W421VGL",
+    "category": "TABLE",
+    "image_path": "images\\B07W421VGL.jpg",
+    "gt_color": "Grey",
+    "gt_style": "table de chevet"
+  },
+  "B07HZ4ZQS7": {
+    "item_id": "B07HZ4ZQS7",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ4ZQS7.jpg",
+    "gt_color": "\u77f3\u8272",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07VNLBJQ1": {
+    "item_id": "B07VNLBJQ1",
+    "category": "SOFA",
+    "image_path": "images\\B07VNLBJQ1.jpg",
+    "gt_color": "Colore Rame",
+    "gt_style": "Divano a seduta singola"
+  },
+  "B07DBHB6D4": {
+    "item_id": "B07DBHB6D4",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHB6D4.jpg",
+    "gt_color": "\u7070\u8272\uff08Brushed Nickel\uff09",
+    "gt_style": "\u53f0\u706f"
+  },
+  "B07DBGJ3TF": {
+    "item_id": "B07DBGJ3TF",
+    "category": "TABLE",
+    "image_path": "images\\B07DBGJ3TF.jpg",
+    "gt_color": "Madera gastada",
+    "gt_style": "\u684c\u5b50"
+  },
+  "B07HZ4918H": {
+    "item_id": "B07HZ4918H",
+    "category": "CHAIR",
+    "image_path": "images\\B07HZ4918H.jpg",
+    "gt_color": "\uc544\uc774\ubcf4\ub9ac",
+    "gt_style": "Cama para silla"
+  },
+  "B071W5VCTH": {
+    "item_id": "B071W5VCTH",
+    "category": "SOFA",
+    "image_path": "images\\B071W5VCTH.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B075X4JJL7": {
+    "item_id": "B075X4JJL7",
+    "category": "CHAIR",
+    "image_path": "images\\B075X4JJL7.jpg",
+    "gt_color": "\u94c1\u7070\u8272",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07K51RV9K": {
+    "item_id": "B07K51RV9K",
+    "category": "LAMP",
+    "image_path": "images\\B07K51RV9K.jpg",
+    "gt_color": "Nickel",
+    "gt_style": "modern"
+  },
+  "B07SQ9P548": {
+    "item_id": "B07SQ9P548",
+    "category": "TABLE",
+    "image_path": "images\\B07SQ9P548.jpg",
+    "gt_color": "Espresso",
+    "gt_style": "Contemporary"
+  },
+  "B07B4MD55M": {
+    "item_id": "B07B4MD55M",
+    "category": "CHAIR",
+    "image_path": "images\\B07B4MD55M.jpg",
+    "gt_color": "Driftwood Leather",
+    "gt_style": "\u0639\u0635\u0631\u064a"
+  },
+  "B07HK85S41": {
+    "item_id": "B07HK85S41",
+    "category": "LAMP",
+    "image_path": "images\\B07HK85S41.jpg",
+    "gt_color": "Negro mate y lat\u00f3n envejecido.",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B079997BJ8": {
+    "item_id": "B079997BJ8",
+    "category": "CHAIR",
+    "image_path": "images\\B079997BJ8.jpg",
+    "gt_color": "\u0928\u0940\u0932\u093e",
+    "gt_style": "\u0915\u0902\u091f\u0947\u0902\u092a\u0930\u0947\u0930\u0940"
+  },
+  "B07RHB221M": {
+    "item_id": "B07RHB221M",
+    "category": "SOFA",
+    "image_path": "images\\B07RHB221M.jpg",
+    "gt_color": "\u0c32\u0c47\u0c24 \u0c17\u0c4b\u0c27\u0c41\u0c2e",
+    "gt_style": "\u0c38\u0c2e\u0c15\u0c3e\u0c32\u0c40\u0c28"
+  },
+  "B082QDKRC5": {
+    "item_id": "B082QDKRC5",
+    "category": "SOFA",
+    "image_path": "images\\B082QDKRC5.jpg",
+    "gt_color": "Co\u00f1ac",
+    "gt_style": "Sof\u00e1"
+  },
+  "B07Q3WM678": {
+    "item_id": "B07Q3WM678",
+    "category": "CHAIR",
+    "image_path": "images\\B07Q3WM678.jpg",
+    "gt_color": "\u84dd\u8272",
+    "gt_style": "Silla compacta"
+  },
+  "B078J7HR4N": {
+    "item_id": "B078J7HR4N",
+    "category": "CHAIR",
+    "image_path": "images\\B078J7HR4N.jpg",
+    "gt_color": "Maroon with Pink Piping",
+    "gt_style": "\u0c95\u0c82\u0c9f\u0cc6\u0c82\u0caa\u0ccb\u0cb0\u0cb0\u0cbf"
+  },
+  "B078JFGB7B": {
+    "item_id": "B078JFGB7B",
+    "category": "CHAIR",
+    "image_path": "images\\B078JFGB7B.jpg",
+    "gt_color": "\u0d2a\u0d3f\u0d19\u0d4d\u0d15\u0d4d",
+    "gt_style": "\u0d38\u0d2e\u0d15\u0d3e\u0d32\u0d3f\u0d15\u0d02"
+  },
+  "B07M6PKCPV": {
+    "item_id": "B07M6PKCPV",
+    "category": "TABLE",
+    "image_path": "images\\B07M6PKCPV.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "\u684c\u5b50"
+  },
+  "B07STFRDFK": {
+    "item_id": "B07STFRDFK",
+    "category": "TABLE",
+    "image_path": "images\\B07STFRDFK.jpg",
+    "gt_color": "\u0d2c\u0d39\u0d41\u0d35\u0d7c\u0d23\u0d4d\u0d23\u0d02",
+    "gt_style": "\u0d38\u0d2e\u0d15\u0d3e\u0d32\u0d3f\u0d15\u0d02"
+  },
+  "B082VSXML3": {
+    "item_id": "B082VSXML3",
+    "category": "TABLE",
+    "image_path": "images\\B082VSXML3.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "Mesa de comedor"
+  },
+  "B07J2R9Y7F": {
+    "item_id": "B07J2R9Y7F",
+    "category": "CHAIR",
+    "image_path": "images\\B07J2R9Y7F.jpg",
+    "gt_color": "Terciopelo de pizarr\u00f3n.",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07QPZK6MJ": {
+    "item_id": "B07QPZK6MJ",
+    "category": "TABLE",
+    "image_path": "images\\B07QPZK6MJ.jpg",
+    "gt_color": "Blanc Brillant",
+    "gt_style": "Table de chevet"
+  },
+  "B084Z9DS2Y": {
+    "item_id": "B084Z9DS2Y",
+    "category": "LAMP",
+    "image_path": "images\\B084Z9DS2Y.jpg",
+    "gt_color": "white",
+    "gt_style": "40 LEDs"
+  },
+  "B086VZ3MYR": {
+    "item_id": "B086VZ3MYR",
+    "category": "CHAIR",
+    "image_path": "images\\B086VZ3MYR.jpg",
+    "gt_color": "Blue",
+    "gt_style": "Power Reclining Sofa"
+  },
+  "B071FMSYCH": {
+    "item_id": "B071FMSYCH",
+    "category": "CHAIR",
+    "image_path": "images\\B071FMSYCH.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\u5317\u6b27"
+  },
+  "B07DBHLX1W": {
+    "item_id": "B07DBHLX1W",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHLX1W.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07GFG6JN7": {
+    "item_id": "B07GFG6JN7",
+    "category": "TABLE",
+    "image_path": "images\\B07GFG6JN7.jpg",
+    "gt_color": "Black/Grey",
+    "gt_style": "Lift-Top Coffee Table With Lower Shelf"
+  },
+  "B07SSJDRL4": {
+    "item_id": "B07SSJDRL4",
+    "category": "SOFA",
+    "image_path": "images\\B07SSJDRL4.jpg",
+    "gt_color": "Buff Beige",
+    "gt_style": "Contemporary"
+  },
+  "B075X4VW2P": {
+    "item_id": "B075X4VW2P",
+    "category": "SOFA",
+    "image_path": "images\\B075X4VW2P.jpg",
+    "gt_color": "Gris paloma",
+    "gt_style": "\u062a\u0631\u0627\u0646\u0632\u064a\u0634\u064a\u0646\u0627\u0644"
+  },
+  "B07HZ7K2TZ": {
+    "item_id": "B07HZ7K2TZ",
+    "category": "CHAIR",
+    "image_path": "images\\B07HZ7K2TZ.jpg",
+    "gt_color": "\u77f3\u8272",
+    "gt_style": "\u4e61\u6751\u98ce"
+  },
+  "B07K7MGC5H": {
+    "item_id": "B07K7MGC5H",
+    "category": "TABLE",
+    "image_path": "images\\B07K7MGC5H.jpg",
+    "gt_color": "Natuurlijk",
+    "gt_style": "modern"
+  },
+  "B07MBFDS3B": {
+    "item_id": "B07MBFDS3B",
+    "category": "TABLE",
+    "image_path": "images\\B07MBFDS3B.jpg",
+    "gt_color": "Dark Espresso \u5496\u5561\u8272",
+    "gt_style": "\u684c\u5b50"
+  },
+  "B075X2WN27": {
+    "item_id": "B075X2WN27",
+    "category": "CHAIR",
+    "image_path": "images\\B075X2WN27.jpg",
+    "gt_color": "\u5e72\u9091\u8272",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07DBHC337": {
+    "item_id": "B07DBHC337",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBHC337.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\u4e61\u6751\u98ce"
+  },
+  "B07HK3W6ZP": {
+    "item_id": "B07HK3W6ZP",
+    "category": "LAMP",
+    "image_path": "images\\B07HK3W6ZP.jpg",
+    "gt_color": "\u9999\u69df\u94f6\u8272",
+    "gt_style": "Coastal"
+  },
+  "B07J2TXJFT": {
+    "item_id": "B07J2TXJFT",
+    "category": "TABLE",
+    "image_path": "images\\B07J2TXJFT.jpg",
+    "gt_color": "Red",
+    "gt_style": "iPad 12.9\""
+  },
+  "B07VMLFZCD": {
+    "item_id": "B07VMLFZCD",
+    "category": "SOFA",
+    "image_path": "images\\B07VMLFZCD.jpg",
+    "gt_color": "Marron",
+    "gt_style": "Canap\u00e9 3\u00a0places"
+  },
+  "B0824FN4MK": {
+    "item_id": "B0824FN4MK",
+    "category": "LAMP",
+    "image_path": "images\\B0824FN4MK.jpg",
+    "gt_color": "Sea Foam Green",
+    "gt_style": "Round Table"
+  },
+  "B01FJEZSDU": {
+    "item_id": "B01FJEZSDU",
+    "category": "TABLE",
+    "image_path": "images\\B01FJEZSDU.jpg",
+    "gt_color": "Red",
+    "gt_style": "Altavoz y cable de audio de 3.5 mm"
+  },
+  "B07VN7936W": {
+    "item_id": "B07VN7936W",
+    "category": "SOFA",
+    "image_path": "images\\B07VN7936W.jpg",
+    "gt_color": "Gris Fonc\u00e9",
+    "gt_style": "Canap\u00e9"
+  },
+  "B07TJV6Q7B": {
+    "item_id": "B07TJV6Q7B",
+    "category": "CHAIR",
+    "image_path": "images\\B07TJV6Q7B.jpg",
+    "gt_color": "Bottlegreen Velvet",
+    "gt_style": "Modern"
+  },
+  "B07JHFG6H4": {
+    "item_id": "B07JHFG6H4",
+    "category": "TABLE",
+    "image_path": "images\\B07JHFG6H4.jpg",
+    "gt_color": "Maroon",
+    "gt_style": "Laptop Sleeve"
+  },
+  "B07SHYN8WK": {
+    "item_id": "B07SHYN8WK",
+    "category": "SOFA",
+    "image_path": "images\\B07SHYN8WK.jpg",
+    "gt_color": "Grigio",
+    "gt_style": "POGGIAPIEDI (48 x 93)"
+  },
+  "B07QH595HH": {
+    "item_id": "B07QH595HH",
+    "category": "TABLE",
+    "image_path": "images\\B07QH595HH.jpg",
+    "gt_color": "\u30d6\u30e9\u30c3\u30af",
+    "gt_style": "\u30d7\u30ed\u30d5\u30a7\u30c3\u30b7\u30e7\u30ca\u30eb"
+  },
+  "B07DBHBCXQ": {
+    "item_id": "B07DBHBCXQ",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBHBCXQ.jpg",
+    "gt_color": "\ube14\ub8e8",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07J55B89H": {
+    "item_id": "B07J55B89H",
+    "category": "CHAIR",
+    "image_path": "images\\B07J55B89H.jpg",
+    "gt_color": "Grey",
+    "gt_style": "Modern"
+  },
+  "B07KRB8CGJ": {
+    "item_id": "B07KRB8CGJ",
+    "category": "SOFA",
+    "image_path": "images\\B07KRB8CGJ.jpg",
+    "gt_color": "Brown",
+    "gt_style": "Wyatt"
+  },
+  "B07H8SZNZ3": {
+    "item_id": "B07H8SZNZ3",
+    "category": "TABLE",
+    "image_path": "images\\B07H8SZNZ3.jpg",
+    "gt_color": "Wellington eiken",
+    "gt_style": "Salontafel"
+  },
+  "B01NCOR0VZ": {
+    "item_id": "B01NCOR0VZ",
+    "category": "TABLE",
+    "image_path": "images\\B01NCOR0VZ.jpg",
+    "gt_color": "White",
+    "gt_style": "Lift-Top Coffee Table With Lower Shelf"
+  },
+  "B07K7K7GLP": {
+    "item_id": "B07K7K7GLP",
+    "category": "CHAIR",
+    "image_path": "images\\B07K7K7GLP.jpg",
+    "gt_color": "Natural",
+    "gt_style": "X"
+  },
+  "B0728NW8FP": {
+    "item_id": "B0728NW8FP",
+    "category": "CHAIR",
+    "image_path": "images\\B0728NW8FP.jpg",
+    "gt_color": "\u6d77\u519b\u84dd",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B071SLGX8T": {
+    "item_id": "B071SLGX8T",
+    "category": "SOFA",
+    "image_path": "images\\B071SLGX8T.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07B4SC9N7": {
+    "item_id": "B07B4SC9N7",
+    "category": "LAMP",
+    "image_path": "images\\B07B4SC9N7.jpg",
+    "gt_color": "Matte Black With Antique Brass",
+    "gt_style": "L\u00e1mpara de pie"
+  },
+  "B07FM66MSY": {
+    "item_id": "B07FM66MSY",
+    "category": "CHAIR",
+    "image_path": "images\\B07FM66MSY.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07HZ7634C": {
+    "item_id": "B07HZ7634C",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ7634C.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07VSTTVNX": {
+    "item_id": "B07VSTTVNX",
+    "category": "SOFA",
+    "image_path": "images\\B07VSTTVNX.jpg",
+    "gt_color": "Verde Oscuro",
+    "gt_style": "Sof\u00e1 de tres plazas"
+  },
+  "B084S12MYC": {
+    "item_id": "B084S12MYC",
+    "category": "CHAIR",
+    "image_path": "images\\B084S12MYC.jpg",
+    "gt_color": "Verde (Mint)",
+    "gt_style": "Morden"
+  },
+  "B016ID34BO": {
+    "item_id": "B016ID34BO",
+    "category": "CHAIR",
+    "image_path": "images\\B016ID34BO.jpg",
+    "gt_color": "Black",
+    "gt_style": "Single"
+  },
+  "B082VML3Q3": {
+    "item_id": "B082VML3Q3",
+    "category": "CHAIR",
+    "image_path": "images\\B082VML3Q3.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B072PZ4LVN": {
+    "item_id": "B072PZ4LVN",
+    "category": "SOFA",
+    "image_path": "images\\B072PZ4LVN.jpg",
+    "gt_color": "\u7070\u8272\u7f16\u7ec7",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07HGJKVXL": {
+    "item_id": "B07HGJKVXL",
+    "category": "TABLE",
+    "image_path": "images\\B07HGJKVXL.jpg",
+    "gt_color": "Grey top/Black edge",
+    "gt_style": "Trapezoid"
+  },
+  "B071CYL5HH": {
+    "item_id": "B071CYL5HH",
+    "category": "TABLE",
+    "image_path": "images\\B071CYL5HH.jpg",
+    "gt_color": "Armada",
+    "gt_style": "iPad Pro 10.5\""
+  },
+  "B07KR4GYCH": {
+    "item_id": "B07KR4GYCH",
+    "category": "CHAIR",
+    "image_path": "images\\B07KR4GYCH.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Bonded Leather"
+  },
+  "B07B4N29DG": {
+    "item_id": "B07B4N29DG",
+    "category": "SOFA",
+    "image_path": "images\\B07B4N29DG.jpg",
+    "gt_color": "\ube14\ub8e8",
+    "gt_style": "Glam"
+  },
+  "B075Z8GZ9X": {
+    "item_id": "B075Z8GZ9X",
+    "category": "TABLE",
+    "image_path": "images\\B075Z8GZ9X.jpg",
+    "gt_color": "\u68d5\u8272",
+    "gt_style": "veladora"
+  },
+  "B07ML7P8W6": {
+    "item_id": "B07ML7P8W6",
+    "category": "LAMP",
+    "image_path": "images\\B07ML7P8W6.jpg",
+    "gt_color": "\u7070\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07TDDBG62": {
+    "item_id": "B07TDDBG62",
+    "category": "LAMP",
+    "image_path": "images\\B07TDDBG62.jpg",
+    "gt_color": "Soft White",
+    "gt_style": "20W"
+  },
+  "B07JJZ22NB": {
+    "item_id": "B07JJZ22NB",
+    "category": "CHAIR",
+    "image_path": "images\\B07JJZ22NB.jpg",
+    "gt_color": "Bergsbl\u00e5",
+    "gt_style": "Matsalsstol"
+  },
+  "B07HPKX8SW": {
+    "item_id": "B07HPKX8SW",
+    "category": "SOFA",
+    "image_path": "images\\B07HPKX8SW.jpg",
+    "gt_color": "Grey",
+    "gt_style": "Modern"
+  },
+  "B07H8SK66F": {
+    "item_id": "B07H8SK66F",
+    "category": "TABLE",
+    "image_path": "images\\B07H8SK66F.jpg",
+    "gt_color": "Roble Canyon",
+    "gt_style": "Mesa de Comedor 180cm"
+  },
+  "B07TGC2DT5": {
+    "item_id": "B07TGC2DT5",
+    "category": "CHAIR",
+    "image_path": "images\\B07TGC2DT5.jpg",
+    "gt_color": "Gris",
+    "gt_style": "Silla de comedor"
+  },
+  "B085FHVGWV": {
+    "item_id": "B085FHVGWV",
+    "category": "CHAIR",
+    "image_path": "images\\B085FHVGWV.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Classic"
+  },
+  "B07JCDQWM6": {
+    "item_id": "B07JCDQWM6",
+    "category": "SOFA",
+    "image_path": "images\\B07JCDQWM6.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07JK8CKL6": {
+    "item_id": "B07JK8CKL6",
+    "category": "CHAIR",
+    "image_path": "images\\B07JK8CKL6.jpg",
+    "gt_color": "modr\u00e1",
+    "gt_style": "Set mit 2 Esszimmerst\u00fchlen"
+  },
+  "B07K7M4YMV": {
+    "item_id": "B07K7M4YMV",
+    "category": "TABLE",
+    "image_path": "images\\B07K7M4YMV.jpg",
+    "gt_color": "Natuurlijk",
+    "gt_style": "modern"
+  },
+  "B07K29RL2C": {
+    "item_id": "B07K29RL2C",
+    "category": "SOFA",
+    "image_path": "images\\B07K29RL2C.jpg",
+    "gt_color": "Stone",
+    "gt_style": "Benavento"
+  },
+  "B07KRBBPJ2": {
+    "item_id": "B07KRBBPJ2",
+    "category": "SOFA",
+    "image_path": "images\\B07KRBBPJ2.jpg",
+    "gt_color": "Cream",
+    "gt_style": "Linoso"
+  },
+  "B07L1DX1LH": {
+    "item_id": "B07L1DX1LH",
+    "category": "TABLE",
+    "image_path": "images\\B07L1DX1LH.jpg",
+    "gt_color": "Wenge",
+    "gt_style": "Contemporary"
+  },
+  "B001CD1GFM": {
+    "item_id": "B001CD1GFM",
+    "category": "LAMP",
+    "image_path": "images\\B001CD1GFM.jpg",
+    "gt_color": "Polished Nickel",
+    "gt_style": "Moderno"
+  },
+  "B07BW8P2F7": {
+    "item_id": "B07BW8P2F7",
+    "category": "SOFA",
+    "image_path": "images\\B07BW8P2F7.jpg",
+    "gt_color": "Beige",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07KR4TZVT": {
+    "item_id": "B07KR4TZVT",
+    "category": "SOFA",
+    "image_path": "images\\B07KR4TZVT.jpg",
+    "gt_color": "Chocolate",
+    "gt_style": "Jupiter"
+  },
+  "B07K2RFFT5": {
+    "item_id": "B07K2RFFT5",
+    "category": "SOFA",
+    "image_path": "images\\B07K2RFFT5.jpg",
+    "gt_color": "Trixie Linen",
+    "gt_style": "Trixie Performance"
+  },
+  "B07DBHLG7K": {
+    "item_id": "B07DBHLG7K",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHLG7K.jpg",
+    "gt_color": "N\u00edquel cepillado con pantalla blanca.",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07GDSDQW2": {
+    "item_id": "B07GDSDQW2",
+    "category": "TABLE",
+    "image_path": "images\\B07GDSDQW2.jpg",
+    "gt_color": "Walnut Veneer",
+    "gt_style": "Modern"
+  },
+  "B086VZGZCB": {
+    "item_id": "B086VZGZCB",
+    "category": "CHAIR",
+    "image_path": "images\\B086VZGZCB.jpg",
+    "gt_color": "Ash",
+    "gt_style": "Chair"
+  },
+  "B084T7TZDG": {
+    "item_id": "B084T7TZDG",
+    "category": "CHAIR",
+    "image_path": "images\\B084T7TZDG.jpg",
+    "gt_color": "Black/Black",
+    "gt_style": "22.4\"Wx22.8\"Dx28.75\"H"
+  },
+  "B07WH2P2FC": {
+    "item_id": "B07WH2P2FC",
+    "category": "SOFA",
+    "image_path": "images\\B07WH2P2FC.jpg",
+    "gt_color": "LIGHT GREY",
+    "gt_style": "Contemporary"
+  },
+  "B00XBC3BF0": {
+    "item_id": "B00XBC3BF0",
+    "category": "CHAIR",
+    "image_path": "images\\B00XBC3BF0.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u6905\u5b50"
+  },
+  "B07GDZ8HN6": {
+    "item_id": "B07GDZ8HN6",
+    "category": "TABLE",
+    "image_path": "images\\B07GDZ8HN6.jpg",
+    "gt_color": "Walnut Veneer",
+    "gt_style": "Modern"
+  },
+  "B072J8V5CX": {
+    "item_id": "B072J8V5CX",
+    "category": "TABLE",
+    "image_path": "images\\B072J8V5CX.jpg",
+    "gt_color": "Gray",
+    "gt_style": "iPad 9.7\""
+  },
+  "B081NWZ341": {
+    "item_id": "B081NWZ341",
+    "category": "LAMP",
+    "image_path": "images\\B081NWZ341.jpg",
+    "gt_color": "White",
+    "gt_style": "Twilight Star"
+  },
+  "B082XLFFCG": {
+    "item_id": "B082XLFFCG",
+    "category": "LAMP",
+    "image_path": "images\\B082XLFFCG.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "\u684c\u5b50"
+  },
+  "B075X43FD2": {
+    "item_id": "B075X43FD2",
+    "category": "SOFA",
+    "image_path": "images\\B075X43FD2.jpg",
+    "gt_color": "\u9e3d\u5b50",
+    "gt_style": "\u5de5\u4e1a\u7528"
+  },
+  "B07QVKHVX1": {
+    "item_id": "B07QVKHVX1",
+    "category": "TABLE",
+    "image_path": "images\\B07QVKHVX1.jpg",
+    "gt_color": "Maroon",
+    "gt_style": "AmazonBasics Laptop Sleeve - 17-Inch, Maroon"
+  },
+  "B07D4F6ZKC": {
+    "item_id": "B07D4F6ZKC",
+    "category": "CHAIR",
+    "image_path": "images\\B07D4F6ZKC.jpg",
+    "gt_color": "White",
+    "gt_style": "Llamativo ecl\u00e9ctico"
+  },
+  "B07B4FZKFK": {
+    "item_id": "B07B4FZKFK",
+    "category": "CHAIR",
+    "image_path": "images\\B07B4FZKFK.jpg",
+    "gt_color": "Eclipse Blue",
+    "gt_style": "\u0631\u0627\u0633\u062a\u064a\u0643"
+  },
+  "B07TJW3NHW": {
+    "item_id": "B07TJW3NHW",
+    "category": "CHAIR",
+    "image_path": "images\\B07TJW3NHW.jpg",
+    "gt_color": "Noir",
+    "gt_style": "Chaise de bureau"
+  },
+  "B078J9MF2W": {
+    "item_id": "B078J9MF2W",
+    "category": "CHAIR",
+    "image_path": "images\\B078J9MF2W.jpg",
+    "gt_color": "\u0c06\u0c15\u0c41\u0c2a\u0c1a\u0c4d\u0c1a",
+    "gt_style": "\u0c38\u0c2e\u0c15\u0c3e\u0c32\u0c40\u0c28"
+  },
+  "B07BWK59TF": {
+    "item_id": "B07BWK59TF",
+    "category": "SOFA",
+    "image_path": "images\\B07BWK59TF.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07P9Y5SDP": {
+    "item_id": "B07P9Y5SDP",
+    "category": "CHAIR",
+    "image_path": "images\\B07P9Y5SDP.jpg",
+    "gt_color": "\u6df1\u68d5\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B084MMLP68": {
+    "item_id": "B084MMLP68",
+    "category": "TABLE",
+    "image_path": "images\\B084MMLP68.jpg",
+    "gt_color": "Blanco",
+    "gt_style": "Mesa de consola"
+  },
+  "B07QNNY2RZ": {
+    "item_id": "B07QNNY2RZ",
+    "category": "TABLE",
+    "image_path": "images\\B07QNNY2RZ.jpg",
+    "gt_color": "\u010dern\u00e1",
+    "gt_style": "AmazonBasics \u2013 Laptoph\u00fclle, 38 cm, schwarz"
+  },
+  "B0746KJVP2": {
+    "item_id": "B0746KJVP2",
+    "category": "CHAIR",
+    "image_path": "images\\B0746KJVP2.jpg",
+    "gt_color": "\u5929\u7136",
+    "gt_style": "Glam"
+  },
+  "B07Y5VWF19": {
+    "item_id": "B07Y5VWF19",
+    "category": "TABLE",
+    "image_path": "images\\B07Y5VWF19.jpg",
+    "gt_color": "Granito blanco",
+    "gt_style": "Mesa redonda"
+  },
+  "B07C9W437G": {
+    "item_id": "B07C9W437G",
+    "category": "CHAIR",
+    "image_path": "images\\B07C9W437G.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B082VMZGDG": {
+    "item_id": "B082VMZGDG",
+    "category": "SOFA",
+    "image_path": "images\\B082VMZGDG.jpg",
+    "gt_color": "\ube14\ub8e8",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07SLDKWZZ": {
+    "item_id": "B07SLDKWZZ",
+    "category": "TABLE",
+    "image_path": "images\\B07SLDKWZZ.jpg",
+    "gt_color": "Core Beech",
+    "gt_style": "Modern"
+  },
+  "B07GDMC6LX": {
+    "item_id": "B07GDMC6LX",
+    "category": "TABLE",
+    "image_path": "images\\B07GDMC6LX.jpg",
+    "gt_color": "Walnut Veneer",
+    "gt_style": "Modern"
+  },
+  "B075X4VM8W": {
+    "item_id": "B075X4VM8W",
+    "category": "SOFA",
+    "image_path": "images\\B075X4VM8W.jpg",
+    "gt_color": "\u6728\u70ad\u76ae\u9769",
+    "gt_style": "\u5de5\u4e1a\u7528"
+  },
+  "B07TJ8SVKY": {
+    "item_id": "B07TJ8SVKY",
+    "category": "TABLE",
+    "image_path": "images\\B07TJ8SVKY.jpg",
+    "gt_color": "Wood Natural",
+    "gt_style": "Moderne"
+  },
+  "B075ZBVZPB": {
+    "item_id": "B075ZBVZPB",
+    "category": "TABLE",
+    "image_path": "images\\B075ZBVZPB.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "Moderna casa de campo."
+  },
+  "B07B4FZHH6": {
+    "item_id": "B07B4FZHH6",
+    "category": "CHAIR",
+    "image_path": "images\\B07B4FZHH6.jpg",
+    "gt_color": "\u6728\u70ad\u76ae\u9769",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07SHYWLVJ": {
+    "item_id": "B07SHYWLVJ",
+    "category": "SOFA",
+    "image_path": "images\\B07SHYWLVJ.jpg",
+    "gt_color": "Pois",
+    "gt_style": "CHAISE LONGUE (93 x 145)"
+  },
+  "B07B4GXZNW": {
+    "item_id": "B07B4GXZNW",
+    "category": "SOFA",
+    "image_path": "images\\B07B4GXZNW.jpg",
+    "gt_color": "\u6df1\u7070\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07DBDX57T": {
+    "item_id": "B07DBDX57T",
+    "category": "SOFA",
+    "image_path": "images\\B07DBDX57T.jpg",
+    "gt_color": "\u05e9\u05d7\u05d5\u05e8",
+    "gt_style": "\u062a\u0631\u0627\u0646\u0632\u064a\u0634\u064a\u0646\u0627\u0644"
+  },
+  "B07L3WRJ6R": {
+    "item_id": "B07L3WRJ6R",
+    "category": "CHAIR",
+    "image_path": "images\\B07L3WRJ6R.jpg",
+    "gt_color": "\u6d45\u7c73\u8272",
+    "gt_style": "Ajustable, giratorio."
+  },
+  "B07VNMY3WN": {
+    "item_id": "B07VNMY3WN",
+    "category": "TABLE",
+    "image_path": "images\\B07VNMY3WN.jpg",
+    "gt_color": "Brown",
+    "gt_style": "Coffee Table"
+  },
+  "B07B4W24LB": {
+    "item_id": "B07B4W24LB",
+    "category": "LAMP",
+    "image_path": "images\\B07B4W24LB.jpg",
+    "gt_color": "Negro Mate Con Detalles de Acero Cepillado.",
+    "gt_style": "L\u00e1mpara de pie"
+  },
+  "B07MDJYKXR": {
+    "item_id": "B07MDJYKXR",
+    "category": "CHAIR",
+    "image_path": "images\\B07MDJYKXR.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07BWL4C2Y": {
+    "item_id": "B07BWL4C2Y",
+    "category": "SOFA",
+    "image_path": "images\\B07BWL4C2Y.jpg",
+    "gt_color": "Eclipse Blue",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07DBF73HJ": {
+    "item_id": "B07DBF73HJ",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBF73HJ.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B084Z8CXXN": {
+    "item_id": "B084Z8CXXN",
+    "category": "LAMP",
+    "image_path": "images\\B084Z8CXXN.jpg",
+    "gt_color": "white",
+    "gt_style": "48 LEDs"
+  },
+  "B011J4C3ZK": {
+    "item_id": "B011J4C3ZK",
+    "category": "TABLE",
+    "image_path": "images\\B011J4C3ZK.jpg",
+    "gt_color": "Navy",
+    "gt_style": "1-Pack"
+  },
+  "B07HZ1L353": {
+    "item_id": "B07HZ1L353",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ1L353.jpg",
+    "gt_color": "\ud558\uc580\uc0c9",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07DBGPHG5": {
+    "item_id": "B07DBGPHG5",
+    "category": "CHAIR",
+    "image_path": "images\\B07DBGPHG5.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B072LVP6WB": {
+    "item_id": "B072LVP6WB",
+    "category": "TABLE",
+    "image_path": "images\\B072LVP6WB.jpg",
+    "gt_color": "\u7c89\u7ea2\u8272",
+    "gt_style": "iPad 9.7\""
+  },
+  "B07P5LMCLD": {
+    "item_id": "B07P5LMCLD",
+    "category": "SOFA",
+    "image_path": "images\\B07P5LMCLD.jpg",
+    "gt_color": "\u7956\u6bcd\u7eff",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07QMQMQHM": {
+    "item_id": "B07QMQMQHM",
+    "category": "TABLE",
+    "image_path": "images\\B07QMQMQHM.jpg",
+    "gt_color": "Black",
+    "gt_style": "AmazonBasics Tablet Sleeve - 10-Inch, Black"
+  },
+  "B07KRBDTVQ": {
+    "item_id": "B07KRBDTVQ",
+    "category": "CHAIR",
+    "image_path": "images\\B07KRBDTVQ.jpg",
+    "gt_color": "Denim Blue",
+    "gt_style": "Jitterbug"
+  },
+  "B07RJFQKN1": {
+    "item_id": "B07RJFQKN1",
+    "category": "TABLE",
+    "image_path": "images\\B07RJFQKN1.jpg",
+    "gt_color": "\u092d\u0942\u0930\u093e",
+    "gt_style": "\u0915\u0902\u091f\u0947\u0902\u092a\u0930\u0947\u0930\u0940"
+  },
+  "B07VNL9T87": {
+    "item_id": "B07VNL9T87",
+    "category": "SOFA",
+    "image_path": "images\\B07VNL9T87.jpg",
+    "gt_color": "Antracit, svart tr\u00e4ben",
+    "gt_style": "2,5-sits soffa"
+  },
+  "B07ML7P94G": {
+    "item_id": "B07ML7P94G",
+    "category": "TABLE",
+    "image_path": "images\\B07ML7P94G.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "Mesa de comedor peque\u00f1a"
+  },
+  "B07BWKFNF6": {
+    "item_id": "B07BWKFNF6",
+    "category": "CHAIR",
+    "image_path": "images\\B07BWKFNF6.jpg",
+    "gt_color": "Linen",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B082JH65ZF": {
+    "item_id": "B082JH65ZF",
+    "category": "LAMP",
+    "image_path": "images\\B082JH65ZF.jpg",
+    "gt_color": "Bronce oscuro",
+    "gt_style": "mesa"
+  },
+  "B07J2YB486": {
+    "item_id": "B07J2YB486",
+    "category": "CHAIR",
+    "image_path": "images\\B07J2YB486.jpg",
+    "gt_color": "\ub124\uc774\ube44",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07HX2ZLKK": {
+    "item_id": "B07HX2ZLKK",
+    "category": "TABLE",
+    "image_path": "images\\B07HX2ZLKK.jpg",
+    "gt_color": "\u0627\u0633\u0648\u062f",
+    "gt_style": "w/ 32GB Samsung Memory Card"
+  },
+  "B07SK9MKQK": {
+    "item_id": "B07SK9MKQK",
+    "category": "TABLE",
+    "image_path": "images\\B07SK9MKQK.jpg",
+    "gt_color": "Core Beech",
+    "gt_style": "Modern"
+  },
+  "B075X4WBLM": {
+    "item_id": "B075X4WBLM",
+    "category": "SOFA",
+    "image_path": "images\\B075X4WBLM.jpg",
+    "gt_color": "Beige",
+    "gt_style": "Mid-Century modern"
+  },
+  "B07MF1S4SK": {
+    "item_id": "B07MF1S4SK",
+    "category": "LAMP",
+    "image_path": "images\\B07MF1S4SK.jpg",
+    "gt_color": "\u0628\u0631\u0648\u0646\u0632\u064a",
+    "gt_style": "Round Table Lamp"
+  },
+  "B07QXJQCPF": {
+    "item_id": "B07QXJQCPF",
+    "category": "TABLE",
+    "image_path": "images\\B07QXJQCPF.jpg",
+    "gt_color": "legergroen",
+    "gt_style": "AmazonBasics laptophoes, 38 cm, legergroen"
+  },
+  "B07HZ6VT4D": {
+    "item_id": "B07HZ6VT4D",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ6VT4D.jpg",
+    "gt_color": "Linen",
+    "gt_style": "Sof\u00e1 esquinero orientado hacia la izquierda"
+  },
+  "B07JWPM3KX": {
+    "item_id": "B07JWPM3KX",
+    "category": "TABLE",
+    "image_path": "images\\B07JWPM3KX.jpg",
+    "gt_color": "White High Gloss and Mat With Elemnts of Oak Wotan and Timber",
+    "gt_style": "Modern"
+  },
+  "B07VST5W6F": {
+    "item_id": "B07VST5W6F",
+    "category": "SOFA",
+    "image_path": "images\\B07VST5W6F.jpg",
+    "gt_color": "Verde Scuro",
+    "gt_style": "Divano a 2 posti"
+  },
+  "B07JKTRSSZ": {
+    "item_id": "B07JKTRSSZ",
+    "category": "CHAIR",
+    "image_path": "images\\B07JKTRSSZ.jpg",
+    "gt_color": "Grigio Chiaro",
+    "gt_style": "Set da 2 sedie da pranzo"
+  },
+  "B07WJ5SQ4D": {
+    "item_id": "B07WJ5SQ4D",
+    "category": "SOFA",
+    "image_path": "images\\B07WJ5SQ4D.jpg",
+    "gt_color": "DARK GREY",
+    "gt_style": "Contemporary"
+  },
+  "B071W5V75T": {
+    "item_id": "B071W5V75T",
+    "category": "CHAIR",
+    "image_path": "images\\B071W5V75T.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "Moderna casa de campo."
+  },
+  "B07HPQJHN2": {
+    "item_id": "B07HPQJHN2",
+    "category": "SOFA",
+    "image_path": "images\\B07HPQJHN2.jpg",
+    "gt_color": "Grey",
+    "gt_style": "Modern"
+  },
+  "B07DBDZMSS": {
+    "item_id": "B07DBDZMSS",
+    "category": "TABLE",
+    "image_path": "images\\B07DBDZMSS.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "\u4f20\u7edf"
+  },
+  "B075X4HZVX": {
+    "item_id": "B075X4HZVX",
+    "category": "CHAIR",
+    "image_path": "images\\B075X4HZVX.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07DT153M1": {
+    "item_id": "B07DT153M1",
+    "category": "LAMP",
+    "image_path": "images\\B07DT153M1.jpg",
+    "gt_color": "\u54d1\u5149\u9ed1\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07B4GQ964": {
+    "item_id": "B07B4GQ964",
+    "category": "CHAIR",
+    "image_path": "images\\B07B4GQ964.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07B86VTX4": {
+    "item_id": "B07B86VTX4",
+    "category": "TABLE",
+    "image_path": "images\\B07B86VTX4.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "0"
+  },
+  "B07B4MRV2H": {
+    "item_id": "B07B4MRV2H",
+    "category": "CHAIR",
+    "image_path": "images\\B07B4MRV2H.jpg",
+    "gt_color": "\u70ad\u9ed1\u8272",
+    "gt_style": "\u4e61\u6751\u98ce"
+  },
+  "B07S4CDHPS": {
+    "item_id": "B07S4CDHPS",
+    "category": "TABLE",
+    "image_path": "images\\B07S4CDHPS.jpg",
+    "gt_color": "Noir et Finition B\u00e9ton",
+    "gt_style": "Table basse"
+  },
+  "B07THSVKFC": {
+    "item_id": "B07THSVKFC",
+    "category": "CHAIR",
+    "image_path": "images\\B07THSVKFC.jpg",
+    "gt_color": "Bianco",
+    "gt_style": "Sedia da scrivania"
+  },
+  "B07DBHGZP8": {
+    "item_id": "B07DBHGZP8",
+    "category": "SOFA",
+    "image_path": "images\\B07DBHGZP8.jpg",
+    "gt_color": "\u6df1\u7070\u8272",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07DBB7N9L": {
+    "item_id": "B07DBB7N9L",
+    "category": "TABLE",
+    "image_path": "images\\B07DBB7N9L.jpg",
+    "gt_color": "Dark Espresso \u5496\u5561\u8272",
+    "gt_style": "Mesa lateral peque\u00f1a"
+  },
+  "B07S62NQFY": {
+    "item_id": "B07S62NQFY",
+    "category": "TABLE",
+    "image_path": "images\\B07S62NQFY.jpg",
+    "gt_color": "White",
+    "gt_style": "2-Drawer Beside Table"
+  },
+  "B07K7NSKCZ": {
+    "item_id": "B07K7NSKCZ",
+    "category": "TABLE",
+    "image_path": "images\\B07K7NSKCZ.jpg",
+    "gt_color": "Natuurlijk",
+    "gt_style": "modern"
+  },
+  "B084L7SNDG": {
+    "item_id": "B084L7SNDG",
+    "category": "TABLE",
+    "image_path": "images\\B084L7SNDG.jpg",
+    "gt_color": "Roble r\u00fastico",
+    "gt_style": "Mesa lateral"
+  },
+  "B07PBZVP19": {
+    "item_id": "B07PBZVP19",
+    "category": "SOFA",
+    "image_path": "images\\B07PBZVP19.jpg",
+    "gt_color": "\u7956\u6bcd\u7eff",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07B4SBZJJ": {
+    "item_id": "B07B4SBZJJ",
+    "category": "TABLE",
+    "image_path": "images\\B07B4SBZJJ.jpg",
+    "gt_color": "Washed Navy",
+    "gt_style": "veladora"
+  },
+  "B07QFP4ZN5": {
+    "item_id": "B07QFP4ZN5",
+    "category": "SOFA",
+    "image_path": "images\\B07QFP4ZN5.jpg",
+    "gt_color": "\u96fe\u7070\u8272",
+    "gt_style": "\u8fc7\u6e21"
+  },
+  "B07J59DFXX": {
+    "item_id": "B07J59DFXX",
+    "category": "CHAIR",
+    "image_path": "images\\B07J59DFXX.jpg",
+    "gt_color": "Grey",
+    "gt_style": "1 place"
+  },
+  "B07PBYX3B6": {
+    "item_id": "B07PBYX3B6",
+    "category": "SOFA",
+    "image_path": "images\\B07PBYX3B6.jpg",
+    "gt_color": "azul",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B07QFB1TLZ": {
+    "item_id": "B07QFB1TLZ",
+    "category": "TABLE",
+    "image_path": "images\\B07QFB1TLZ.jpg",
+    "gt_color": "Natural/Gold",
+    "gt_style": "Mesa redonda de caf\u00e9"
+  },
+  "B07K8XMDPN": {
+    "item_id": "B07K8XMDPN",
+    "category": "SOFA",
+    "image_path": "images\\B07K8XMDPN.jpg",
+    "gt_color": "Gris",
+    "gt_style": "Canap\u00e9 3 places."
+  },
+  "B075X3SHX2": {
+    "item_id": "B075X3SHX2",
+    "category": "SOFA",
+    "image_path": "images\\B075X3SHX2.jpg",
+    "gt_color": "Platino",
+    "gt_style": "\u062a\u0631\u0627\u0646\u0632\u064a\u0634\u064a\u0646\u0627\u0644"
+  },
+  "B07RJFG9Q2": {
+    "item_id": "B07RJFG9Q2",
+    "category": "SOFA",
+    "image_path": "images\\B07RJFG9Q2.jpg",
+    "gt_color": "Windsor Tan",
+    "gt_style": "Contemporary"
+  },
+  "B084S1DM72": {
+    "item_id": "B084S1DM72",
+    "category": "CHAIR",
+    "image_path": "images\\B084S1DM72.jpg",
+    "gt_color": "gris",
+    "gt_style": "Morden"
+  },
+  "B07JGPKZYC": {
+    "item_id": "B07JGPKZYC",
+    "category": "TABLE",
+    "image_path": "images\\B07JGPKZYC.jpg",
+    "gt_color": "Sanremo Oak + Brown Uni/ Sanremo Oak",
+    "gt_style": "Extendable Table"
+  },
+  "B07HZ5P7P9": {
+    "item_id": "B07HZ5P7P9",
+    "category": "CHAIR",
+    "image_path": "images\\B07HZ5P7P9.jpg",
+    "gt_color": "\uc544\uc774\ubcf4\ub9ac",
+    "gt_style": "Sill\u00f3n de amor orientado a la izquierda"
+  },
+  "B07B4N28JV": {
+    "item_id": "B07B4N28JV",
+    "category": "SOFA",
+    "image_path": "images\\B07B4N28JV.jpg",
+    "gt_color": "Rouge Red",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07QFP5W3W": {
+    "item_id": "B07QFP5W3W",
+    "category": "SOFA",
+    "image_path": "images\\B07QFP5W3W.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B0074621KA": {
+    "item_id": "B0074621KA",
+    "category": "TABLE",
+    "image_path": "images\\B0074621KA.jpg",
+    "gt_color": "Fall",
+    "gt_style": "Tradizionale"
+  },
+  "B08296GDX9": {
+    "item_id": "B08296GDX9",
+    "category": "LAMP",
+    "image_path": "images\\B08296GDX9.jpg",
+    "gt_color": "Blanco",
+    "gt_style": "Copo de nieve esmerilado."
+  },
+  "B086JK1PJ2": {
+    "item_id": "B086JK1PJ2",
+    "category": "CHAIR",
+    "image_path": "images\\B086JK1PJ2.jpg",
+    "gt_color": "Grey",
+    "gt_style": "With Nailheads"
+  },
+  "B07DBDPMWN": {
+    "item_id": "B07DBDPMWN",
+    "category": "TABLE",
+    "image_path": "images\\B07DBDPMWN.jpg",
+    "gt_color": "Gris",
+    "gt_style": "Country Rustic"
+  },
+  "B07B4N276W": {
+    "item_id": "B07B4N276W",
+    "category": "SOFA",
+    "image_path": "images\\B07B4N276W.jpg",
+    "gt_color": "\u00a0\u0628\u0646\u064a \u0633\u064a\u0644\u064a\u062a",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07B82PXCW": {
+    "item_id": "B07B82PXCW",
+    "category": "TABLE",
+    "image_path": "images\\B07B82PXCW.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "0"
+  },
+  "B07QVRTT6J": {
+    "item_id": "B07QVRTT6J",
+    "category": "TABLE",
+    "image_path": "images\\B07QVRTT6J.jpg",
+    "gt_color": "Eiche-nachbildung",
+    "gt_style": "Boekenkast"
+  },
+  "B001CCUHBM": {
+    "item_id": "B001CCUHBM",
+    "category": "LAMP",
+    "image_path": "images\\B001CCUHBM.jpg",
+    "gt_color": "Cromado",
+    "gt_style": "Moderno"
+  },
+  "B07K7K4CDY": {
+    "item_id": "B07K7K4CDY",
+    "category": "TABLE",
+    "image_path": "images\\B07K7K4CDY.jpg",
+    "gt_color": "Naturel",
+    "gt_style": "Moderne"
+  },
+  "B07SHXMRCC": {
+    "item_id": "B07SHXMRCC",
+    "category": "SOFA",
+    "image_path": "images\\B07SHXMRCC.jpg",
+    "gt_color": "Bleu Marine",
+    "gt_style": "MODULE 1 PLACE (70\u00a0x\u00a0100\u00a0cm)"
+  },
+  "B075X38PZ7": {
+    "item_id": "B075X38PZ7",
+    "category": "TABLE",
+    "image_path": "images\\B075X38PZ7.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "veladora"
+  },
+  "B07HZ782JC": {
+    "item_id": "B07HZ782JC",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ782JC.jpg",
+    "gt_color": "\ub124\uc774\ube44",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B075X4PRPW": {
+    "item_id": "B075X4PRPW",
+    "category": "SOFA",
+    "image_path": "images\\B075X4PRPW.jpg",
+    "gt_color": "\ube14\ub8e8",
+    "gt_style": "\u9ec4\u94dc"
+  },
+  "B07H2BTCFZ": {
+    "item_id": "B07H2BTCFZ",
+    "category": "TABLE",
+    "image_path": "images\\B07H2BTCFZ.jpg",
+    "gt_color": "Dark Brown",
+    "gt_style": "Traditional"
+  },
+  "B086B6MMNC": {
+    "item_id": "B086B6MMNC",
+    "category": "SOFA",
+    "image_path": "images\\B086B6MMNC.jpg",
+    "gt_color": "Green",
+    "gt_style": "Modern"
+  },
+  "B072FVHNS7": {
+    "item_id": "B072FVHNS7",
+    "category": "SOFA",
+    "image_path": "images\\B072FVHNS7.jpg",
+    "gt_color": "\uadf8\ub808\uc774",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07VQSWMXP": {
+    "item_id": "B07VQSWMXP",
+    "category": "SOFA",
+    "image_path": "images\\B07VQSWMXP.jpg",
+    "gt_color": "Grigio/Blu",
+    "gt_style": "Divano a 3 posti"
+  },
+  "B084MMGCWB": {
+    "item_id": "B084MMGCWB",
+    "category": "TABLE",
+    "image_path": "images\\B084MMGCWB.jpg",
+    "gt_color": "Blanco",
+    "gt_style": "Mesa para caf\u00e9"
+  },
+  "B07SHXZX4Z": {
+    "item_id": "B07SHXZX4Z",
+    "category": "SOFA",
+    "image_path": "images\\B07SHXZX4Z.jpg",
+    "gt_color": "Vert Citron",
+    "gt_style": "MODULE 1\u00a0PLACE (93\u00a0x\u00a0100\u00a0cm)"
+  },
+  "B07QJ9MPSM": {
+    "item_id": "B07QJ9MPSM",
+    "category": "TABLE",
+    "image_path": "images\\B07QJ9MPSM.jpg",
+    "gt_color": "\u7070\u8272",
+    "gt_style": "AmazonBasics - Funda para port\u00e1til (con asa)"
+  },
+  "B082DPC6ZJ": {
+    "item_id": "B082DPC6ZJ",
+    "category": "LAMP",
+    "image_path": "images\\B082DPC6ZJ.jpg",
+    "gt_color": "Piedra sint\u00e9tica de color blanco.",
+    "gt_style": "Moderno"
+  },
+  "B07QF9Y71V": {
+    "item_id": "B07QF9Y71V",
+    "category": "TABLE",
+    "image_path": "images\\B07QF9Y71V.jpg",
+    "gt_color": "Antique Natural/Black",
+    "gt_style": "Industrial"
+  },
+  "B07QZR4MYF": {
+    "item_id": "B07QZR4MYF",
+    "category": "TABLE",
+    "image_path": "images\\B07QZR4MYF.jpg",
+    "gt_color": "gris",
+    "gt_style": "AmazonBasics - Malet\u00edn para port\u00e1til, 38 cm, gris"
+  },
+  "B07B4MYPXN": {
+    "item_id": "B07B4MYPXN",
+    "category": "SOFA",
+    "image_path": "images\\B07B4MYPXN.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B072PZVY6C": {
+    "item_id": "B072PZVY6C",
+    "category": "SOFA",
+    "image_path": "images\\B072PZVY6C.jpg",
+    "gt_color": "\ud558\uc580\uc0c9",
+    "gt_style": "Moderno de meados do s\u00e9culo"
+  },
+  "B07VPQMSTL": {
+    "item_id": "B07VPQMSTL",
+    "category": "TABLE",
+    "image_path": "images\\B07VPQMSTL.jpg",
+    "gt_color": "Gris",
+    "gt_style": "Mesa de Centro"
+  },
+  "B07HPJ8S3K": {
+    "item_id": "B07HPJ8S3K",
+    "category": "SOFA",
+    "image_path": "images\\B07HPJ8S3K.jpg",
+    "gt_color": "Ecru",
+    "gt_style": "Modern"
+  },
+  "B011J4CEP4": {
+    "item_id": "B011J4CEP4",
+    "category": "TABLE",
+    "image_path": "images\\B011J4CEP4.jpg",
+    "gt_color": "Gris",
+    "gt_style": "Lot de 1"
+  },
+  "B075X5VCQ5": {
+    "item_id": "B075X5VCQ5",
+    "category": "SOFA",
+    "image_path": "images\\B075X5VCQ5.jpg",
+    "gt_color": "\u77f3\u68d5\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07B4ZFBSQ": {
+    "item_id": "B07B4ZFBSQ",
+    "category": "LAMP",
+    "image_path": "images\\B07B4ZFBSQ.jpg",
+    "gt_color": "Nickel",
+    "gt_style": "Modern"
+  },
+  "B07B82PXCM": {
+    "item_id": "B07B82PXCM",
+    "category": "TABLE",
+    "image_path": "images\\B07B82PXCM.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "0"
+  },
+  "B01FJECR34": {
+    "item_id": "B01FJECR34",
+    "category": "TABLE",
+    "image_path": "images\\B01FJECR34.jpg",
+    "gt_color": "Black",
+    "gt_style": "Altavoz y cable de audio de 3.5 mm"
+  },
+  "B07S4C7X4Z": {
+    "item_id": "B07S4C7X4Z",
+    "category": "TABLE",
+    "image_path": "images\\B07S4C7X4Z.jpg",
+    "gt_color": "Negro Y Efecto Hormig\u00f3n",
+    "gt_style": "Mesa de centro"
+  },
+  "B07B4M6BS1": {
+    "item_id": "B07B4M6BS1",
+    "category": "SOFA",
+    "image_path": "images\\B07B4M6BS1.jpg",
+    "gt_color": "Eclipse Blue",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B07JQKSDWW": {
+    "item_id": "B07JQKSDWW",
+    "category": "SOFA",
+    "image_path": "images\\B07JQKSDWW.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "Loveseat"
+  },
+  "B07P8STJ2Q": {
+    "item_id": "B07P8STJ2Q",
+    "category": "SOFA",
+    "image_path": "images\\B07P8STJ2Q.jpg",
+    "gt_color": "azul",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B07HZ6X7ZK": {
+    "item_id": "B07HZ6X7ZK",
+    "category": "SOFA",
+    "image_path": "images\\B07HZ6X7ZK.jpg",
+    "gt_color": "\uc544\uc774\ubcf4\ub9ac",
+    "gt_style": "Sof\u00e1 chaise de orientaci\u00f3n derecha"
+  },
+  "B07SFXGSK6": {
+    "item_id": "B07SFXGSK6",
+    "category": "SOFA",
+    "image_path": "images\\B07SFXGSK6.jpg",
+    "gt_color": "Bleu Marine",
+    "gt_style": "MODULE 1\u00a0PLACE (93\u00a0x\u00a0100\u00a0cm)"
+  },
+  "B071SLGYB3": {
+    "item_id": "B071SLGYB3",
+    "category": "SOFA",
+    "image_path": "images\\B071SLGYB3.jpg",
+    "gt_color": "\ubca0\uc774\uc9c0",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B072J8T2VG": {
+    "item_id": "B072J8T2VG",
+    "category": "TABLE",
+    "image_path": "images\\B072J8T2VG.jpg",
+    "gt_color": "Pink",
+    "gt_style": "iPad 9.7\""
+  },
+  "B07B8RYY41": {
+    "item_id": "B07B8RYY41",
+    "category": "TABLE",
+    "image_path": "images\\B07B8RYY41.jpg",
+    "gt_color": "\u68d5\u8272",
+    "gt_style": "Consola multimedia"
+  },
+  "B01M4OYBOI": {
+    "item_id": "B01M4OYBOI",
+    "category": "TABLE",
+    "image_path": "images\\B01M4OYBOI.jpg",
+    "gt_color": "White",
+    "gt_style": "Oval Coffee Table"
+  },
+  "B086B68MGZ": {
+    "item_id": "B086B68MGZ",
+    "category": "SOFA",
+    "image_path": "images\\B086B68MGZ.jpg",
+    "gt_color": "Brown",
+    "gt_style": "Modern"
+  },
+  "B07VST144L": {
+    "item_id": "B07VST144L",
+    "category": "SOFA",
+    "image_path": "images\\B07VST144L.jpg",
+    "gt_color": "Grigio Chiaro",
+    "gt_style": "Divano a 2 posti"
+  },
+  "B07KR9WBJ9": {
+    "item_id": "B07KR9WBJ9",
+    "category": "SOFA",
+    "image_path": "images\\B07KR9WBJ9.jpg",
+    "gt_color": "Concreto",
+    "gt_style": "Baldwin"
+  },
+  "B0825F3GBJ": {
+    "item_id": "B0825F3GBJ",
+    "category": "LAMP",
+    "image_path": "images\\B0825F3GBJ.jpg",
+    "gt_color": "Grey",
+    "gt_style": "Stick"
+  },
+  "B07DBJ5X9Q": {
+    "item_id": "B07DBJ5X9Q",
+    "category": "LAMP",
+    "image_path": "images\\B07DBJ5X9Q.jpg",
+    "gt_color": "N\u00edquel cepillado con cristal azul.",
+    "gt_style": "\u7ecf\u5178"
+  },
+  "B07HKGZWBN": {
+    "item_id": "B07HKGZWBN",
+    "category": "LAMP",
+    "image_path": "images\\B07HKGZWBN.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u4f20\u7edf"
+  },
+  "B07B4M6933": {
+    "item_id": "B07B4M6933",
+    "category": "SOFA",
+    "image_path": "images\\B07B4M6933.jpg",
+    "gt_color": "\u062d\u0628\u0631 \u0623\u0632\u0631\u0642",
+    "gt_style": "\u0635\u0646\u0627\u0639\u064a"
+  },
+  "B082XLC9B4": {
+    "item_id": "B082XLC9B4",
+    "category": "LAMP",
+    "image_path": "images\\B082XLC9B4.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "Task"
+  },
+  "B0824FB7WR": {
+    "item_id": "B0824FB7WR",
+    "category": "LAMP",
+    "image_path": "images\\B0824FB7WR.jpg",
+    "gt_color": "Brushed Nickel",
+    "gt_style": "Floor"
+  },
+  "B07DTF76PJ": {
+    "item_id": "B07DTF76PJ",
+    "category": "LAMP",
+    "image_path": "images\\B07DTF76PJ.jpg",
+    "gt_color": "\u53e4\u94dc\u8272",
+    "gt_style": "Modern"
+  },
+  "B07K4YTVKH": {
+    "item_id": "B07K4YTVKH",
+    "category": "LAMP",
+    "image_path": "images\\B07K4YTVKH.jpg",
+    "gt_color": "gr\u00e5",
+    "gt_style": "modern"
+  },
+  "B07B4Z2YVW": {
+    "item_id": "B07B4Z2YVW",
+    "category": "LAMP",
+    "image_path": "images\\B07B4Z2YVW.jpg",
+    "gt_color": "\u9ec4\u94dc\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B075X2Y4HQ": {
+    "item_id": "B075X2Y4HQ",
+    "category": "LAMP",
+    "image_path": "images\\B075X2Y4HQ.jpg",
+    "gt_color": "\ube14\ub799",
+    "gt_style": "Antiguo/Vintage"
+  },
+  "B075X2FZSM": {
+    "item_id": "B075X2FZSM",
+    "category": "LAMP",
+    "image_path": "images\\B075X2FZSM.jpg",
+    "gt_color": "\ube0c\ub77c\uc6b4",
+    "gt_style": "\ud14c\uc774\ube14 \ub7a8\ud504"
+  },
+  "B07DBHM1SZ": {
+    "item_id": "B07DBHM1SZ",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHM1SZ.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "con brazo de lectura"
+  },
+  "B089LB7TJP": {
+    "item_id": "B089LB7TJP",
+    "category": "LAMP",
+    "image_path": "images\\B089LB7TJP.jpg",
+    "gt_color": "Dark Grey",
+    "gt_style": "one-sided"
+  },
+  "B07DBCN4C2": {
+    "item_id": "B07DBCN4C2",
+    "category": "LAMP",
+    "image_path": "images\\B07DBCN4C2.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\ud14c\uc774\ube14 \ub7a8\ud504"
+  },
+  "B07ML7PPZC": {
+    "item_id": "B07ML7PPZC",
+    "category": "LAMP",
+    "image_path": "images\\B07ML7PPZC.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "\u53e4\u8463"
+  },
+  "B0742DNBGB": {
+    "item_id": "B0742DNBGB",
+    "category": "LAMP",
+    "image_path": "images\\B0742DNBGB.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "L\u00e1mpara para mesa"
+  },
+  "B0824FDMR6": {
+    "item_id": "B0824FDMR6",
+    "category": "LAMP",
+    "image_path": "images\\B0824FDMR6.jpg",
+    "gt_color": "Tortoise Print",
+    "gt_style": "Cylinder Table"
+  },
+  "B0824DZTZF": {
+    "item_id": "B0824DZTZF",
+    "category": "LAMP",
+    "image_path": "images\\B0824DZTZF.jpg",
+    "gt_color": "White",
+    "gt_style": "Torchiere"
+  },
+  "B0824FJCS5": {
+    "item_id": "B0824FJCS5",
+    "category": "LAMP",
+    "image_path": "images\\B0824FJCS5.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "Floor"
+  },
+  "B07DBDV67C": {
+    "item_id": "B07DBDV67C",
+    "category": "LAMP",
+    "image_path": "images\\B07DBDV67C.jpg",
+    "gt_color": "\u7070\u8272\uff08Brushed Nickel\uff09",
+    "gt_style": "L\u00e1mpara de mesa de 47 cm."
+  },
+  "B07MHMNK1L": {
+    "item_id": "B07MHMNK1L",
+    "category": "LAMP",
+    "image_path": "images\\B07MHMNK1L.jpg",
+    "gt_color": "\u7c73\u8272",
+    "gt_style": "\ubcc0\ucc9c\ud558\ub294"
+  },
+  "B07B4ZPJ4L": {
+    "item_id": "B07B4ZPJ4L",
+    "category": "LAMP",
+    "image_path": "images\\B07B4ZPJ4L.jpg",
+    "gt_color": "Black",
+    "gt_style": "Floor Lamp"
+  },
+  "B07HKGZW7X": {
+    "item_id": "B07HKGZW7X",
+    "category": "LAMP",
+    "image_path": "images\\B07HKGZW7X.jpg",
+    "gt_color": "\u9999\u69df\u94f6\u8272",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B082XMQR55": {
+    "item_id": "B082XMQR55",
+    "category": "LAMP",
+    "image_path": "images\\B082XMQR55.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u684c\u5b50"
+  },
+  "B07HK8NDXS": {
+    "item_id": "B07HK8NDXS",
+    "category": "LAMP",
+    "image_path": "images\\B07HK8NDXS.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u4e61\u6751\u98ce"
+  },
+  "B07MF1SFGP": {
+    "item_id": "B07MF1SFGP",
+    "category": "LAMP",
+    "image_path": "images\\B07MF1SFGP.jpg",
+    "gt_color": "\u84dd\u8272",
+    "gt_style": "Dise\u00f1o de plumas."
+  },
+  "B07DBJQC4S": {
+    "item_id": "B07DBJQC4S",
+    "category": "LAMP",
+    "image_path": "images\\B07DBJQC4S.jpg",
+    "gt_color": "Bronce oscuro con cristal ahumado.",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B075X2FW7C": {
+    "item_id": "B075X2FW7C",
+    "category": "LAMP",
+    "image_path": "images\\B075X2FW7C.jpg",
+    "gt_color": "\ube14\ub8e8",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B073776MS9": {
+    "item_id": "B073776MS9",
+    "category": "LAMP",
+    "image_path": "images\\B073776MS9.jpg",
+    "gt_color": "Dorado",
+    "gt_style": "Mini Table Lamp"
+  },
+  "B07QD5SDWK": {
+    "item_id": "B07QD5SDWK",
+    "category": "LAMP",
+    "image_path": "images\\B07QD5SDWK.jpg",
+    "gt_color": "\u4eff\u65e7\u7070\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B082XLGHKK": {
+    "item_id": "B082XLGHKK",
+    "category": "LAMP",
+    "image_path": "images\\B082XLGHKK.jpg",
+    "gt_color": "\u767d\u8272",
+    "gt_style": "Task"
+  },
+  "B082JHJKGM": {
+    "item_id": "B082JHJKGM",
+    "category": "LAMP",
+    "image_path": "images\\B082JHJKGM.jpg",
+    "gt_color": "Cuerda natural.",
+    "gt_style": "Mid-Century Modern"
+  },
+  "B075X2NLJZ": {
+    "item_id": "B075X2NLJZ",
+    "category": "LAMP",
+    "image_path": "images\\B075X2NLJZ.jpg",
+    "gt_color": "White",
+    "gt_style": "Pineapple"
+  },
+  "B07HK85S6P": {
+    "item_id": "B07HK85S6P",
+    "category": "LAMP",
+    "image_path": "images\\B07HK85S6P.jpg",
+    "gt_color": "gris",
+    "gt_style": "L\u00e1mpara de pie"
+  },
+  "B07HK5T3SQ": {
+    "item_id": "B07HK5T3SQ",
+    "category": "LAMP",
+    "image_path": "images\\B07HK5T3SQ.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u4f20\u7edf"
+  },
+  "B07DBHW7X6": {
+    "item_id": "B07DBHW7X6",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHW7X6.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "\u53f0\u706f"
+  },
+  "B07B4ZK8BR": {
+    "item_id": "B07B4ZK8BR",
+    "category": "LAMP",
+    "image_path": "images\\B07B4ZK8BR.jpg",
+    "gt_color": "\u9ed1\u8272",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B082DPTNDH": {
+    "item_id": "B082DPTNDH",
+    "category": "LAMP",
+    "image_path": "images\\B082DPTNDH.jpg",
+    "gt_color": "Negro",
+    "gt_style": "Moderno"
+  },
+  "B07DT6BB57": {
+    "item_id": "B07DT6BB57",
+    "category": "LAMP",
+    "image_path": "images\\B07DT6BB57.jpg",
+    "gt_color": "\u54d1\u5149\u9ed1\u8272",
+    "gt_style": "\ud14c\uc774\ube14 \ub7a8\ud504"
+  },
+  "B07HKGHSR7": {
+    "item_id": "B07HKGHSR7",
+    "category": "LAMP",
+    "image_path": "images\\B07HKGHSR7.jpg",
+    "gt_color": "Negro mate y lat\u00f3n envejecido.",
+    "gt_style": "L\u00e1mpara de mesa de 15.88 pulgadas."
+  },
+  "B073P3HHFT": {
+    "item_id": "B073P3HHFT",
+    "category": "LAMP",
+    "image_path": "images\\B073P3HHFT.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "Antique/Modern/Vintage"
+  },
+  "B07MBFDWNM": {
+    "item_id": "B07MBFDWNM",
+    "category": "LAMP",
+    "image_path": "images\\B07MBFDWNM.jpg",
+    "gt_color": "\u0628\u0631\u0648\u0646\u0632\u064a",
+    "gt_style": "Round Floor Lamp"
+  },
+  "B001CD1GGG": {
+    "item_id": "B001CD1GGG",
+    "category": "LAMP",
+    "image_path": "images\\B001CD1GGG.jpg",
+    "gt_color": "Polished Nickel",
+    "gt_style": "Moderno"
+  },
+  "B07DBHBMBF": {
+    "item_id": "B07DBHBMBF",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHBMBF.jpg",
+    "gt_color": "\u7070\u8272\uff08Brushed Nickel\uff09",
+    "gt_style": "\ud14c\uc774\ube14 \ub7a8\ud504"
+  },
+  "B073P454ZT": {
+    "item_id": "B073P454ZT",
+    "category": "LAMP",
+    "image_path": "images\\B073P454ZT.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "L\u00e1mpara para mesa"
+  },
+  "B07MBFD6F9": {
+    "item_id": "B07MBFD6F9",
+    "category": "LAMP",
+    "image_path": "images\\B07MBFD6F9.jpg",
+    "gt_color": "Black",
+    "gt_style": "Farmhouse Table Lamp"
+  },
+  "B0824FLN7H": {
+    "item_id": "B0824FLN7H",
+    "category": "LAMP",
+    "image_path": "images\\B0824FLN7H.jpg",
+    "gt_color": "Brushed Nickel",
+    "gt_style": "Table"
+  },
+  "B07DBK2P2G": {
+    "item_id": "B07DBK2P2G",
+    "category": "LAMP",
+    "image_path": "images\\B07DBK2P2G.jpg",
+    "gt_color": "Cromo con vidrio azul",
+    "gt_style": "\u73b0\u4ee3"
+  },
+  "B082JHMPP2": {
+    "item_id": "B082JHMPP2",
+    "category": "LAMP",
+    "image_path": "images\\B082JHMPP2.jpg",
+    "gt_color": "Marr\u00f3n",
+    "gt_style": "Piso"
+  },
+  "B073P484RR": {
+    "item_id": "B073P484RR",
+    "category": "LAMP",
+    "image_path": "images\\B073P484RR.jpg",
+    "gt_color": "Black",
+    "gt_style": "Floor Lamp"
+  },
+  "B07B4Z9PL9": {
+    "item_id": "B07B4Z9PL9",
+    "category": "LAMP",
+    "image_path": "images\\B07B4Z9PL9.jpg",
+    "gt_color": "Negro Mate",
+    "gt_style": "L\u00e1mpara de pie"
+  },
+  "B0824F3KVZ": {
+    "item_id": "B0824F3KVZ",
+    "category": "LAMP",
+    "image_path": "images\\B0824F3KVZ.jpg",
+    "gt_color": "White",
+    "gt_style": "Table"
+  },
+  "B073P3WGZZ": {
+    "item_id": "B073P3WGZZ",
+    "category": "LAMP",
+    "image_path": "images\\B073P3WGZZ.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "L\u00e1mpara para mesa"
+  },
+  "B07DBCG1QY": {
+    "item_id": "B07DBCG1QY",
+    "category": "LAMP",
+    "image_path": "images\\B07DBCG1QY.jpg",
+    "gt_color": "\u7070\u8272\uff08Brushed Nickel\uff09",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07DBCG1Q8": {
+    "item_id": "B07DBCG1Q8",
+    "category": "LAMP",
+    "image_path": "images\\B07DBCG1Q8.jpg",
+    "gt_color": "Acero cepillado con cristal transparente.",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B07DBHM1RK": {
+    "item_id": "B07DBHM1RK",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHM1RK.jpg",
+    "gt_color": "\u7070\u8272\uff08Brushed Nickel\uff09",
+    "gt_style": "\u53f0\u706f"
+  },
+  "B0742D9X4R": {
+    "item_id": "B0742D9X4R",
+    "category": "LAMP",
+    "image_path": "images\\B0742D9X4R.jpg",
+    "gt_color": "Black",
+    "gt_style": "Antique/Classic/Contemporary"
+  },
+  "B073P2DNTD": {
+    "item_id": "B073P2DNTD",
+    "category": "LAMP",
+    "image_path": "images\\B073P2DNTD.jpg",
+    "gt_color": "\uace8\ub4dc",
+    "gt_style": "\ud14c\uc774\ube14 \ub7a8\ud504"
+  },
+  "B07DBHPK4G": {
+    "item_id": "B07DBHPK4G",
+    "category": "LAMP",
+    "image_path": "images\\B07DBHPK4G.jpg",
+    "gt_color": "\u6df1\u53e4\u94dc\u8272",
+    "gt_style": "\u843d\u5730\u706f"
+  },
+  "B0824FLS5H": {
+    "item_id": "B0824FLS5H",
+    "category": "LAMP",
+    "image_path": "images\\B0824FLS5H.jpg",
+    "gt_color": "Chrome",
+    "gt_style": "Table"
+  },
+  "B07B4ZBB7R": {
+    "item_id": "B07B4ZBB7R",
+    "category": "LAMP",
+    "image_path": "images\\B07B4ZBB7R.jpg",
+    "gt_color": "Antique Brass",
+    "gt_style": "L\u00e1mpara de pie"
+  }
+}
