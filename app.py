@@ -255,7 +255,7 @@ def label_html(label):
 
 def render_score_bar(score, color):
     pct = int(score * 100)
-    # Kept on a single line to prevent unwanted Markdown formatting
+    
     return f'<div style="background:#1e2330; border-radius:4px; height:6px; width:100%; margin-top:4px;"><div style="width:{pct}%; height:6px; background:{color}; border-radius:4px;"></div></div>'
 
 
@@ -275,7 +275,7 @@ def render_claims(labeled_claims):
         label = claim["label"]
         color = score_color(score)
         
-        # Flushed entirely to the left so it doesn't trigger a Markdown code block
+        
         st.markdown(f"""
 <div class="claim-row">
 <div style="flex:1">
@@ -293,7 +293,7 @@ def render_claims(labeled_claims):
 
 results, captions, claims_data, metadata = load_data()
 
-# ── Sidebar ──────────────────────────────────────────────────────────────────
+
 with st.sidebar:
     st.markdown("## 🔍 VLM Hallucination\nDetector")
     st.markdown("---")
@@ -336,7 +336,7 @@ with st.sidebar:
         """, unsafe_allow_html=True)
 
 
-# ── Mode 1: Results Browser ───────────────────────────────────────────────────
+
 if "Results" in mode:
     st.markdown(f'<h1 style="margin-bottom:4px">Results Browser <span class="results-badge">400 images</span></h1>', unsafe_allow_html=True)
     st.markdown('<p style="color:#475569; margin-bottom:24px; font-size:0.88rem">Browse pre-computed hallucination detection results from the ABO dataset pipeline.</p>', unsafe_allow_html=True)
@@ -415,7 +415,6 @@ if "Results" in mode:
             """, unsafe_allow_html=True)
 
 
-# ── Mode 2: Live Demo ─────────────────────────────────────────────────────────
 else:
     st.markdown(f'<h1 style="margin-bottom:4px">Live Demo <span class="live-badge">lite models</span></h1>', unsafe_allow_html=True)
     st.markdown('<p style="color:#475569; margin-bottom:24px; font-size:0.88rem">Upload any product image — lightweight models run hallucination detection in real time.</p>', unsafe_allow_html=True)
@@ -459,7 +458,7 @@ else:
 
                         device = "cuda" if torch.cuda.is_available() else "cpu"
 
-                        # ── Step 1: BLIP caption ──────────────────────────────
+                       
                         st.markdown('<div class="section-header">Step 1 — Caption Generation</div>', unsafe_allow_html=True)
                         blip_proc = BlipProcessor.from_pretrained("Salesforce/blip-image-captioning-base")
                         blip_model = BlipForConditionalGeneration.from_pretrained("Salesforce/blip-image-captioning-base").to(device)
@@ -469,10 +468,10 @@ else:
                         caption = blip_proc.decode(out[0], skip_special_tokens=True)
                         st.markdown(f'<div class="caption-box">{caption}</div>', unsafe_allow_html=True)
 
-                        # ── Step 2: Claim extraction via Flan-T5 ──────────────
+                        
                         st.markdown('<div class="section-header">Step 2 — Claim Extraction</div>', unsafe_allow_html=True)
 
-                        # Load tokenizer and model directly instead of using the deprecated pipeline
+                        
                         t5_tokenizer = AutoTokenizer.from_pretrained("google/flan-t5-base")
                         t5_model = AutoModelForSeq2SeqLM.from_pretrained("google/flan-t5-base").to(device)
 
@@ -484,18 +483,18 @@ else:
                         raw_claims = {}
                         
                         for attr, prompt in prompts.items():
-                            # Tokenize the prompt and move to the appropriate device (CPU or GPU)
+                            
                             inputs = t5_tokenizer(prompt, return_tensors="pt", truncation=True).to(device)
                             
-                            # Generate the response
+                            
                             with torch.no_grad():
                                 outputs = t5_model.generate(**inputs, max_new_tokens=30)
                                 
-                            # Decode the generated tokens back into a string
+                            
                             result = t5_tokenizer.decode(outputs[0], skip_special_tokens=True).strip()
                             raw_claims[attr] = result
 
-                        # ── Step 3: CLIP color/style verification ─────────────
+                       
                         clip_model = CLIPModel.from_pretrained("openai/clip-vit-base-patch32").to(device)
                         clip_proc = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
 
@@ -505,7 +504,7 @@ else:
                                 logits = clip_model(**inp).logits_per_image
                             return round(torch.sigmoid(logits).item(), 3)
 
-                        # ── Step 4: BART NLI material verification ────────────
+                        
                         nli = hf_pipeline("zero-shot-classification", model="facebook/bart-large-mnli", device=-1)
 
                         def nli_score(claim):
@@ -513,7 +512,7 @@ else:
                             idx = res["labels"].index(claim)
                             return round(res["scores"][idx], 3)
 
-                        # ── Step 5: YOLOv8n component verification ────────────
+                       
                         yolo = YOLO("yolov8n.pt")
                         img_np = np.array(img)
                         yolo_res = yolo(img_np, verbose=False)[0]
@@ -529,7 +528,7 @@ else:
                                     return 0.75
                             return 0.2
 
-                        # ── Score fusion & labeling ───────────────────────────
+                        
                         def label_from_score(score):
                             if score >= 0.55:
                                 return "verified"
@@ -552,7 +551,7 @@ else:
                                 "label": label_from_score(score)
                             })
 
-                        # ── Render results ────────────────────────────────────
+                        
                         st.markdown('<div class="section-header">Claim Verification</div>', unsafe_allow_html=True)
                         render_claims(labeled_claims)
 
